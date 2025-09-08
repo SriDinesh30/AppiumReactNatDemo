@@ -17,6 +17,7 @@ prepare_react_native_project!
 #   dependencies: {
 #     ...(process.env.NO_FLIPPER ? { 'react-native-flipper': { platforms: { ios: null } } } : {}),
 # ```
+ENV['NO_FLIPPER'] = "1"
 flipper_config = ENV['NO_FLIPPER'] == "1" ? FlipperConfiguration.disabled : FlipperConfiguration.enabled
 
 linkage = ENV['USE_FRAMEWORKS']
@@ -51,5 +52,13 @@ target 'AppiumReactNatDemo' do
       config[:reactNativePath],
       :mac_catalyst_enabled => false
     )
+
+    # ✅ Small sim-arch hygiene; harmless if already OK
+    installer.pods_project.targets.each do |t|
+      t.build_configurations.each do |bc|
+        # iOS simulator doesn’t use i386 anymore; avoid stray builds
+        bc.build_settings['EXCLUDED_ARCHS[sdk=iphonesimulator*]'] = 'i386'
+      end
+    end
   end
 end

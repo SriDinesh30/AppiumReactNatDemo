@@ -1,79 +1,170 @@
-This is a new [**React Native**](https://reactnative.dev) project, bootstrapped using [`@react-native-community/cli`](https://github.com/react-native-community/cli).
+AppiumReactNatDemo
 
-# Getting Started
+End-to-end mobile test automation demo for a React Native app using WebdriverIO + Appium, with multiple test styles:
 
->**Note**: Make sure you have completed the [React Native - Environment Setup](https://reactnative.dev/docs/environment-setup) instructions till "Creating a new application" step, before proceeding.
+Classic tests (no AI)
 
-## Step 1: Start the Metro Server
+AI-assisted tests (moderate)
 
-First, you will need to start **Metro**, the JavaScript _bundler_ that ships _with_ React Native.
+AI-heavy tests using a local LLM via Ollama
 
-To start Metro, run the following command from the _root_ of your React Native project:
+Light AI tests (minimal AI help)
 
-```bash
-# using npm
-npm start
+Allure reporting for results
 
-# OR using Yarn
-yarn start
-```
+Optional BrowserStack runs (Android, with Local enabled)
 
-## Step 2: Start your Application
+⚠️ Note: BrowserStack iOS requires signed IPA for real devices. Simulator .app or .zip files are not supported.
 
-Let Metro Bundler run in its _own_ terminal. Open a _new_ terminal from the _root_ of your React Native project. Run the following command to start your _Android_ or _iOS_ app:
+📂 Project Structure
+.
+├─ ai/
+│  ├─ client.ts               # Ollama chat client
+│  ├─ planTypes.ts, prompt.ts, runner.ts (optional helpers)
+├─ backend/                   # Demo backend for DB verification
+├─ ios/                       # RN iOS project (Xcode workspace)
+├─ android/                   # RN Android project
+├─ test/
+│  ├─ helpers/                # Test utilities
+│  │  ├─ ai.ts                # AI wrappers (aiPick, aiPickOllama)
+│  │  ├─ alerts.ts            # Platform alert helpers
+│  │  ├─ appActionHelpers.ts  # iOS typing fixes, edge back
+│  │  └─ typing.ts            # clearAndType helpers
+│  ├─ pageobjects/            # Page Object Model screens
+│  │  ├─ Base.screen.ts
+│  │  ├─ Home.screen.ts
+│  │  ├─ Registration.screen.ts
+│  │  └─ Welcome.screen.ts
+│  └─ specs/
+│     ├─ e2e.registration.test.ts        # Classic (no AI)
+│     ├─ e2e.registration.ai.test.ts     # AI-assisted (moderate)
+│     ├─ e2e.registration.ollama.test.ts # AI-heavy (Ollama)
+│     └─ e2e.registration.llm.test.ts    # Light AI
+├─ scripts/
+│  └─ bs-upload-and-set.mjs   # Upload APK to BrowserStack & cache app ID
+├─ wdio.conf.js               # Android local config
+├─ wdio.ios.conf.js           # iOS local config
+├─ wdio.bs.conf.js            # BrowserStack config (Android)
+├─ .env                       # Local env (backend, etc.)
+├─ .env.bs                    # BrowserStack creds/config
+└─ package.json
 
-### For Android
+⚙️ Requirements
+Node.js 18+
+Java 11+, Android SDK (for Android builds)
+Xcode (for iOS simulator builds)
+Appium 3 (via devDependencies)
+Allure CLI (npm i -g allure-commandline or npx allure)
+BrowserStack account for Android tests
 
-```bash
-# using npm
-npm run android
+Optional:
+Ollama (AI-heavy tests) → ollama.com
 
-# OR using Yarn
-yarn android
-```
+ollama pull llama3.1
+ollama serve
 
-### For iOS
+🌍 Environment Files
+.env → Local backend + config
+.env.bs → BrowserStack credentials
 
-```bash
-# using npm
-npm run ios
+Example .env.bs:
+BROWSERSTACK_USERNAME=your_username
+BROWSERSTACK_ACCESS_KEY=your_key
+BROWSERSTACK_APP_ID=bs://<cached_app_id>
+BS_LOCAL_ID=RNBS_1
 
-# OR using Yarn
-yarn ios
-```
+# For AI tests
+LLM_PROVIDER=OLLAMA
+OLLAMA_BASE_URL=http://127.0.0.1:11434
+OLLAMA_MODEL=llama3.1
 
-If everything is set up _correctly_, you should see your new app running in your _Android Emulator_ or _iOS Simulator_ shortly provided you have set up your emulator/simulator correctly.
+📦 Install
+npm ci
 
-This is one way to run your app — you can also run it directly from within Android Studio and Xcode respectively.
+📱 Build the App
 
-## Step 3: Modifying your App
+Android (debug APK for emulator & BrowserStack)
+npm run android:build:emu     # for local emulator
+npm run android:assemble:bs   # for BrowserStack builds
 
-Now that you have successfully run the app, let's modify it.
+iOS (simulator build)
+npm run ios:build:sim
 
-1. Open `App.tsx` in your text editor of choice and edit some lines.
-2. For **Android**: Press the <kbd>R</kbd> key twice or select **"Reload"** from the **Developer Menu** (<kbd>Ctrl</kbd> + <kbd>M</kbd> (on Window and Linux) or <kbd>Cmd ⌘</kbd> + <kbd>M</kbd> (on macOS)) to see your changes!
+Output: ios/build/Build/Products/Debug-iphonesimulator/AppiumReactNatDemo.app
+⚠️ BrowserStack does not accept .app or .zip simulators. Needs signed IPA.
 
-   For **iOS**: Hit <kbd>Cmd ⌘</kbd> + <kbd>R</kbd> in your iOS Simulator to reload the app and see your changes!
+▶️ Run Tests Locally
 
-## Congratulations! :tada:
+Android (Emulator)
+npm run android:test       # Classic (no AI)
+npm run android:test:ai    # Light AI
+npm run android:test:ollama# AI-heavy
+npm run android:run:llm    # Moderate AI
 
-You've successfully run and modified your React Native App. :partying_face:
+iOS (Simulator)
+npm run ios:test
+npm run ios:test:ai
+npm run ios:test:ollama
+npm run ios:test:llm
 
-### Now what?
+☁️ Run on BrowserStack (Android only)
 
-- If you want to add this new React Native code to an existing application, check out the [Integration guide](https://reactnative.dev/docs/integration-with-existing-apps).
-- If you're curious to learn more about React Native, check out the [Introduction to React Native](https://reactnative.dev/docs/getting-started).
+Build & upload (with caching via bs-upload-and-set.mjs)
+source .env.bs
+npm run bs:run        # Classic
+npm run bs:run:ai     # AI-assisted-Light
+npm run bs:run:ollama # AI-heavy
 
-# Troubleshooting
+How upload works
 
-If you can't get this to work, see the [Troubleshooting](https://reactnative.dev/docs/troubleshooting) page.
+scripts/bs-upload-and-set.mjs:
+Builds APK (via Gradle)
+Uploads it to BrowserStack only if changed   
+Updates .env.bs with:
+   BROWSERSTACK_APP_ID
+   BROWSERSTACK_APP_HASH
+This way, unchanged APKs skip re-upload, saving time.
 
-# Learn More
+📊 Reporting (Allure)
+Run after tests:
+npm run allure:gen
+npm run allure:open
+On failure, screenshots are auto-attached.
+For extra screenshots:
+import {driver} from '@wdio/globals';
+await driver.saveScreenshot(`./allure-results/step-${Date.now()}.png`);
 
-To learn more about React Native, take a look at the following resources:
+🛠 Troubleshooting
 
-- [React Native Website](https://reactnative.dev) - learn more about React Native.
-- [Getting Started](https://reactnative.dev/docs/environment-setup) - an **overview** of React Native and how setup your environment.
-- [Learn the Basics](https://reactnative.dev/docs/getting-started) - a **guided tour** of the React Native **basics**.
-- [Blog](https://reactnative.dev/blog) - read the latest official React Native **Blog** posts.
-- [`@facebook/react-native`](https://github.com/facebook/react-native) - the Open Source; GitHub **repository** for React Native.
+Cannot find ../ai/client → fix import path (should be ../../ai/client)
+Ollama not responding → ensure ollama serve is running
+Keyboard issues (iOS) → use typeInto from appActionHelpers.ts
+BS rejects iOS uploads → only signed IPA works, not simulator builds
+Missing elements → dump UI hierarchy:
+   console.log(await driver.getPageSource());
+
+
+💡 Why Appium?
+
+One framework for Android + iOS + hybrid + web
+Cross-language (TypeScript, Java, Python, etc.)
+Cloud-ready (BrowserStack, Sauce Labs, etc.)
+Handles advanced scenarios: biometrics, notifications, deep links, AI element detection
+No app rebuild needed (test prod binaries directly)
+
+🚀 Cheat Sheet
+# Android local
+npm run android:build:emu
+npm run android:test:ollama
+
+# iOS local
+npm run ios:build:sim
+npm run ios:test:ai
+
+# BrowserStack (Android)
+source .env.bs
+npm run bs:run:ollama
+
+# Allure
+npm run allure:gen
+npm run allure:open

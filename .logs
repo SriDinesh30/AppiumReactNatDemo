@@ -1,0 +1,1041 @@
+[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session[39m [90m{"capabilities":{"alwaysMatch":{"platformName":"iOS","appium:automationName":"XCUITest","appium:deviceName":"iPhone 16 Pro","appium:platformVersion":"18.6","appium:app":"/Users/srividyadinesh/AppiumReactNatDemo/ios/build/Build/Products/Debug-iphonesimulator/AppiumReactNatDemo.app","appium:newCommandTimeout":240,"appium:autoAcceptAlerts":false,"appium:shouldWaitForQuiescence":false,"appium:sendKeyStrategy":"setValue"},"firstMatch":[{}]}}[39m
+[38;5;169m[AppiumDriver@e40f][0m Calling AppiumDriver.createSession() with args: [{"alwaysMatch":{"platformName":"iOS","appium:automationName":"XCUITest","appium:deviceName":"iPhone 16 Pro","appium:platformVersion":"18.6","appium:app":"/Users/srividyadinesh/AppiumReactNatDemo/ios/build/Build/Products/Debug-iphonesimulator/AppiumReactNatDemo.app","appium:newCommandTimeout":240,"appium:autoAcceptAlerts":false,"appium:shouldWaitForQuiescence":false,"appium:sendKeyStrategy":"setValue"},"firstMatch":[{}]},{"alwaysMatch":{"platformName":"iOS","appium:automationName":"XCUITest","appium:deviceName":"iPhone 16 Pro","appium:platformVersion":"18.6","appium:app":"/Users/srividyadinesh/AppiumReactNatDemo/ios/build/Build/Products/Debug-iphonesimulator/AppiumReactNatDemo.app","appium:newCommandTimeout":240,"appium:autoAcceptAlerts":false,"appium:shouldWaitForQuiescence":false,"appium:sendKeyStrategy":"setValue"},"firstMatch":[{}]},{"alwaysMatch":{"platformName":"iOS","appium:automationName":"XCUITest","appium:deviceName":"iPhone 16 Pro","appium:platformVersion":"18.6","appium:app":"/Users/srividyadin...
+[38;5;169m[AppiumDriver@e40f][0m Event 'newSessionRequested' logged at 1757049422744 (15:17:02 GMT+1000 (Australian Eastern Standard Time))
+[38;5;112m[Appium][0m Attempting to find matching driver for automationName 'XCUITest' and platformName 'iOS'
+[38;5;112m[Appium][0m The 'xcuitest' driver was installed and matched caps.
+[38;5;112m[Appium][0m Will require it at /Users/srividyadinesh/AppiumReactNatDemo/node_modules/appium-xcuitest-driver
+[38;5;112m[Appium][0m Requiring driver at /Users/srividyadinesh/AppiumReactNatDemo/node_modules/appium-xcuitest-driver/build/index.js
+[38;5;169m[AppiumDriver@e40f][0m Appium v3.0.1 creating new XCUITestDriver (v10.0.2) session
+[38;5;169m[AppiumDriver@e40f][0m Checking BaseDriver versions for Appium and XCUITestDriver
+[38;5;169m[AppiumDriver@e40f][0m Appium's BaseDriver version is 10.0.0
+[38;5;169m[AppiumDriver@e40f][0m XCUITestDriver's BaseDriver version is 10.0.0
+[38;5;169m[AppiumDriver@e40f][0m Enabling relaxed security for this session as per the server configuration. All insecure features will be enabled unless explicitly disabled by --deny-insecure
+[38;5;145m[XCUITestDriver@d91b][0m 
+[38;5;145m[XCUITestDriver@d91b][0m Creating session with W3C capabilities: {
+  "alwaysMatch": {
+    "platformName": "iOS",
+    "appium:automationName": "XCUITest",
+    "appium:deviceName": "iPhone 16 Pro",
+    "appium:platformVersion": "18.6",
+    "appium:app": "/Users/srividyadinesh/AppiumReactNatDemo/ios/build/Build/Products/Debug-iphonesimulator/AppiumReactNatDemo.app",
+    "appium:newCommandTimeout": 240,
+    "appium:autoAcceptAlerts": false,
+    "appium:shouldWaitForQuiescence": false,
+    "appium:sendKeyStrategy": "setValue"
+  },
+  "firstMatch": [
+    {}
+  ]
+}
+[38;5;145m[XCUITestDriver@d91b][0m The following provided capabilities were not recognized by this driver:
+[38;5;145m[XCUITestDriver@d91b][0m   shouldWaitForQuiescence
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Session created with session id: 03bc6f38-92e7-4466-911d-8006f771689c
+[38;5;211m[03bc6f38][0m[38;5;135m[XCUITest][0m Current user: 'srividyadinesh'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m No real device udid has been provided in capabilities. Will select a matching simulator to run the test.
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m iOS SDK Version set to '18.5'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Looking for an existing Simulator with platformName: iOS, platformVersion: 18.6, deviceName: iPhone 16 Pro
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Constructing iOS simulator for Xcode version 16.4 with udid '0C47DFCD-C130-4894-8918-B5C8F6D6FDB0'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Determining device to run tests on: udid: '0C47DFCD-C130-4894-8918-B5C8F6D6FDB0', real device: false
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Event 'xcodeDetailsRetrieved' logged at 1757049423044 (15:17:03 GMT+1000 (Australian Eastern Standard Time))
+[38;5;211m[03bc6f38][0m[38;5;123m[BaseDriver][0m Using local app '/Users/srividyadinesh/AppiumReactNatDemo/ios/build/Build/Products/Debug-iphonesimulator/AppiumReactNatDemo.app'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Caching the manifest for org.reactjs.native.example.AppiumReactNatDemo app from a file source using the key 'a906cfe054b26afbe4f96ccf46fbe75d62650022'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Event 'appConfigured' logged at 1757049423047 (15:17:03 GMT+1000 (Australian Eastern Standard Time))
+[38;5;211m[03bc6f38][0m[38;5;135m[XCUITest][0m Checking whether app '/Users/srividyadinesh/AppiumReactNatDemo/ios/build/Build/Products/Debug-iphonesimulator/AppiumReactNatDemo.app' is actually present on file system
+[38;5;211m[03bc6f38][0m[38;5;135m[XCUITest][0m App is present
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m CFBundleIdentifier: "org.reactjs.native.example.AppiumReactNatDemo"
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Event 'resetStarted' logged at 1757049423048 (15:17:03 GMT+1000 (Australian Eastern Standard Time))
+[38;5;211m[03bc6f38][0m[38;5;176m[simctl][0m Error running 'terminate': An error was encountered processing the command (domain=NSPOSIXErrorDomain, code=3):
+Simulator device failed to terminate org.reactjs.native.example.AppiumReactNatDemo.
+found nothing to terminate
+Underlying error (domain=NSPOSIXErrorDomain, code=3):
+	The request to terminate "org.reactjs.native.example.AppiumReactNatDemo" failed. found nothing to terminate
+	found nothing to terminate
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Reset: failed to terminate Simulator application with id "org.reactjs.native.example.AppiumReactNatDemo"
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Not scrubbing third party app in anticipation of uninstall
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Event 'resetComplete' logged at 1757049423212 (15:17:03 GMT+1000 (Australian Eastern Standard Time))
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Using WDA path: '/Users/srividyadinesh/AppiumReactNatDemo/node_modules/appium-xcuitest-driver/node_modules/appium-webdriveragent'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Using WDA agent: '/Users/srividyadinesh/AppiumReactNatDemo/node_modules/appium-xcuitest-driver/node_modules/appium-webdriveragent/WebDriverAgent.xcodeproj'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Starting log capture for iOS Simulator with udid '0C47DFCD-C130-4894-8918-B5C8F6D6FDB0' via simctl using the following arguments 'log stream --style compact'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Event 'logCaptureStarted' logged at 1757049423931 (15:17:03 GMT+1000 (Australian Eastern Standard Time))
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Setting up simulator
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Setting preferences of 0C47DFCD-C130-4894-8918-B5C8F6D6FDB0 Simulator to {"ConnectHardwareKeyboard":false}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Setting common Simulator preferences to {"RotateWindowWhenSignaledByGuest":true,"StartLastDeviceOnLaunch":false,"DetachOnWindowClose":false,"AttachBootedOnStart":true,"ConnectHardwareKeyboard":false,"PasteboardAutomaticSync":false}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Updated 0C47DFCD-C130-4894-8918-B5C8F6D6FDB0 Simulator preferences at '/Users/srividyadinesh/Library/Preferences/com.apple.iphonesimulator.plist' with {"RotateWindowWhenSignaledByGuest":true,"StartLastDeviceOnLaunch":false,"DetachOnWindowClose":false,"AttachBootedOnStart":true,"ConnectHardwareKeyboard":false,"PasteboardAutomaticSync":false,"DevicePreferences":{"0C47DFCD-C130-4894-8918-B5C8F6D6FDB0":{"ConnectHardwareKeyboard":false,"SimulatorExternalDisplay":2114,"SimulatorWindowRotationAngle":0,"SimulatorWindowGeometry":{"5D85B4B0-08A6-4E5F-B02F-A468D5B5043A":{"WindowCenter":"{97, 1471}","WindowScale":0.8813186813186813},"E8F1AB7D-8A8D-4819-A4AE-F9579D4DBD71":{"WindowCenter":"{756, 506.5}","WindowScale":0.8813186813186813},"C82009DF-221E-442A-BFFF-AD304E83C972":{"WindowCenter":"{1045, 1550.5}","WindowScale":0.889010989010989}},"SimulatorWindowOrientation":"Portrait","ChromeTint":""}}}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Got Simulator UI client PID: 693
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Both Simulator with UDID '0C47DFCD-C130-4894-8918-B5C8F6D6FDB0' and the UI client are currently running
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Event 'simStarted' logged at 1757049424117 (15:17:04 GMT+1000 (Australian Eastern Standard Time))
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Verifying application platform
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m CFBundleSupportedPlatforms: ["iPhoneSimulator"]
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m CFBundleExecutable: "AppiumReactNatDemo"
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Architectures in the fat file: /Users/srividyadinesh/AppiumReactNatDemo/ios/build/Build/Products/Debug-iphonesimulator/AppiumReactNatDemo.app/AppiumReactNatDemo are: x86_64 arm64
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Current process architecture: arm64
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Is Apple Silicon CPU: true
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m App 'org.reactjs.native.example.AppiumReactNatDemo' is already installed
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Reset requested. Removing app with id 'org.reactjs.native.example.AppiumReactNatDemo' from the device
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Parsed BUILD_DIR configuration value: '/Users/srividyadinesh/AppiumReactNatDemo/node_modules/appium-xcuitest-driver/node_modules/appium-webdriveragent/build'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Got derived data root: '/Users/srividyadinesh/AppiumReactNatDemo/node_modules/appium-xcuitest-driver/node_modules'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Installing '/Users/srividyadinesh/AppiumReactNatDemo/ios/build/Build/Products/Debug-iphonesimulator/AppiumReactNatDemo.app' on Simulator with UUID '0C47DFCD-C130-4894-8918-B5C8F6D6FDB0'...
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m The app has been successfully installed in 5092ms
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Event 'appInstalled' logged at 1757049430707 (15:17:10 GMT+1000 (Australian Eastern Standard Time))
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m No obsolete cached processes from previous WDA sessions listening on port 8100 have been found
+[38;5;211m[03bc6f38][0m[38;5;23m[DevCon Factory][0m Requesting connection for device 0C47DFCD-C130-4894-8918-B5C8F6D6FDB0 on local port 8100
+[38;5;211m[03bc6f38][0m[38;5;23m[DevCon Factory][0m Cached connections count: 0
+[38;5;211m[03bc6f38][0m[38;5;23m[DevCon Factory][0m Successfully requested the connection for 0C47DFCD-C130-4894-8918-B5C8F6D6FDB0:8100
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Starting WebDriverAgent initialization with the synchronization key 'XCUITestDriver'
+[38;5;211m[03bc6f38][0m[38;5;151m[WD Proxy][0m NoSessionProxy options: {"server":"127.0.0.1","port":"8100","base":"","timeout":3000,"scheme":"http","reqBasePath":"","sessionId":null}
+[38;5;211m[03bc6f38][0m[38;5;151m[WD Proxy][0m Matched '/status' to command name 'getStatus'
+[38;5;211m[03bc6f38][0m[38;5;151m[WD Proxy][0m Proxying [GET /status] to [GET http://127.0.0.1:8100/status] with no body
+[38;5;211m[03bc6f38][0m[38;5;151m[WD Proxy][0m connect ECONNREFUSED 127.0.0.1:8100
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m WDA is not listening at 'http://127.0.0.1:8100/'. Original error:: Could not proxy command to the remote server. Original error: connect ECONNREFUSED 127.0.0.1:8100
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m WDA is currently not running. There is nothing to cache
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Trying to start WebDriverAgent 2 times with 10000ms interval
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m These values can be customized by changing wdaStartupRetries/wdaStartupRetryInterval capabilities
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Event 'wdaStartAttempted' logged at 1757049430884 (15:17:10 GMT+1000 (Australian Eastern Standard Time))
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Launching WebDriverAgent on the device
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m JWProxy options: {"scheme":"http","server":"127.0.0.1","port":8100,"base":"","timeout":240000,"keepAlive":true,"reqBasePath":"","sessionId":null}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m NoSessionProxy options: {"scheme":"http","server":"127.0.0.1","port":8100,"base":"","timeout":240000,"keepAlive":true,"reqBasePath":"","sessionId":null}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m There is no need to perform the project cleanup. A fresh install has been detected
+[38;5;211m[03bc6f38][0m[38;5;21m[WebDriverAgent][0m Killing running processes 'xcodebuild.*0C47DFCD-C130-4894-8918-B5C8F6D6FDB0, 0C47DFCD-C130-4894-8918-B5C8F6D6FDB0.*XCTRunner, xctest.*0C47DFCD-C130-4894-8918-B5C8F6D6FDB0' for the device 0C47DFCD-C130-4894-8918-B5C8F6D6FDB0...
+[38;5;211m[03bc6f38][0m[38;5;21m[WebDriverAgent][0m 'pgrep -if 0C47DFCD-C130-4894-8918-B5C8F6D6FDB0.*XCTRunner' didn't detect any matching processes. Return code: 1
+[38;5;211m[03bc6f38][0m[38;5;21m[WebDriverAgent][0m 'pgrep -if xctest.*0C47DFCD-C130-4894-8918-B5C8F6D6FDB0' didn't detect any matching processes. Return code: 1
+[38;5;211m[03bc6f38][0m[38;5;21m[WebDriverAgent][0m 'pgrep -if xcodebuild.*0C47DFCD-C130-4894-8918-B5C8F6D6FDB0' didn't detect any matching processes. Return code: 1
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Beginning test with command 'xcodebuild build-for-testing test-without-building -project /Users/srividyadinesh/AppiumReactNatDemo/node_modules/appium-xcuitest-driver/node_modules/appium-webdriveragent/WebDriverAgent.xcodeproj -scheme WebDriverAgentRunner -derivedDataPath /Users/srividyadinesh/AppiumReactNatDemo/node_modules/appium-xcuitest-driver/node_modules -destination id=0C47DFCD-C130-4894-8918-B5C8F6D6FDB0 IPHONEOS_DEPLOYMENT_TARGET=18.6 GCC_TREAT_WARNINGS_AS_ERRORS=0 COMPILER_INDEX_STORE_ENABLE=NO' in directory '/Users/srividyadinesh/AppiumReactNatDemo/node_modules/appium-xcuitest-driver/node_modules/appium-webdriveragent'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Output from xcodebuild will only be logged if any errors are present there. To change this, use 'showXcodeLog' desired capability
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Waiting up to 60000ms for WebDriverAgent to start
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Matched '/status' to command name 'getStatus'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Proxying [GET /status] to [GET http://127.0.0.1:8100/status] with no body
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m connect ECONNREFUSED 127.0.0.1:8100
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Matched '/status' to command name 'getStatus'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Proxying [GET /status] to [GET http://127.0.0.1:8100/status] with no body
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m connect ECONNREFUSED 127.0.0.1:8100
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Matched '/status' to command name 'getStatus'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Proxying [GET /status] to [GET http://127.0.0.1:8100/status] with no body
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m connect ECONNREFUSED 127.0.0.1:8100
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Matched '/status' to command name 'getStatus'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Proxying [GET /status] to [GET http://127.0.0.1:8100/status] with no body
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m connect ECONNREFUSED 127.0.0.1:8100
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Matched '/status' to command name 'getStatus'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Proxying [GET /status] to [GET http://127.0.0.1:8100/status] with no body
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m connect ECONNREFUSED 127.0.0.1:8100
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Matched '/status' to command name 'getStatus'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Proxying [GET /status] to [GET http://127.0.0.1:8100/status] with no body
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m connect ECONNREFUSED 127.0.0.1:8100
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Matched '/status' to command name 'getStatus'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Proxying [GET /status] to [GET http://127.0.0.1:8100/status] with no body
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Got response with status 200: {"value":{"build":{"upgradedAt":"1756195301640","version":"10.0.1","time":"Aug 26 2025 18:04:40","productBundleIdentifier":"com.facebook.WebDriverAgentRunner"},"os":{"testmanagerdVersion":65535,"name":"iOS","sdkVersion":"18.4","version":"18.6"},"device":"iphone","ios":{"simulatorVersion":"18.6","ip":"192.168.4.215"},"message":"WebDriverAgent is ready to accept commands","state":"success","ready":true},"sessionId":null}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m WebDriverAgent information:
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m {
+  "build": {
+    "upgradedAt": "1756195301640",
+    "version": "10.0.1",
+    "time": "Aug 26 2025 18:04:40",
+    "productBundleIdentifier": "com.facebook.WebDriverAgentRunner"
+  },
+  "os": {
+    "testmanagerdVersion": 65535,
+    "name": "iOS",
+    "sdkVersion": "18.4",
+    "version": "18.6"
+  },
+  "device": "iphone",
+  "ios": {
+    "simulatorVersion": "18.6",
+    "ip": "192.168.4.215"
+  },
+  "message": "WebDriverAgent is ready to accept commands",
+  "state": "success",
+  "ready": true
+}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m WebDriverAgent successfully started after 6563ms
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Event 'wdaSessionAttempted' logged at 1757049437480 (15:17:17 GMT+1000 (Australian Eastern Standard Time))
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Sending createSession command to WDA
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Matched '/session' to command name 'createSession'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Proxying [POST /session] to [POST http://127.0.0.1:8100/session] with body: {"capabilities":{"firstMatch":[{"bundleId":"org.reactjs.native.example.AppiumReactNatDemo","arguments":[],"environment":{},"eventloopIdleDelaySec":0,"shouldWaitForQuiescence":true,"shouldUseTestManagerForVisibilityDetection":false,"maxTypingFrequency":60,"shouldUseSingletonTestManager":true,"shouldTerminateApp":true,"forceAppLaunch":true,"useNativeCachingStrategy":true,"forceSimulatorSoftwareKeyboardPresence":true}],"alwaysMatch":{}}}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Got response with status 200: {"value":{"sessionId":"D5C7A883-E9B1-4974-BC0C-6738DD073349","capabilities":{"sdkVersion":"18.6","device":"iphone"}},"sessionId":"D5C7A883-E9B1-4974-BC0C-6738DD073349"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Determined the downstream protocol as 'W3C'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m WDA session startup took 1780ms
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Event 'wdaSessionStarted' logged at 1757049439260 (15:17:19 GMT+1000 (Australian Eastern Standard Time))
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m WebDriverAgent version: '10.0.1'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Event 'wdaStarted' logged at 1757049439261 (15:17:19 GMT+1000 (Australian Eastern Standard Time))
+[38;5;211m[03bc6f38][0m[38;5;123m[BaseDriver][0m The value of 'elementResponseAttributes' setting did not change. Skipping the update for it
+[38;5;211m[03bc6f38][0m[38;5;123m[BaseDriver][0m The value of 'shouldUseCompactResponses' setting did not change. Skipping the update for it
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Forwarding MJPEG server port 9100 to local port 9100
+[38;5;211m[03bc6f38][0m[38;5;23m[DevCon Factory][0m Requesting connection for device 0C47DFCD-C130-4894-8918-B5C8F6D6FDB0 on local port 9100, device port 9100
+[38;5;211m[03bc6f38][0m[38;5;23m[DevCon Factory][0m Cached connections count: 1
+[38;5;211m[03bc6f38][0m[38;5;23m[DevCon Factory][0m Successfully requested the connection for 0C47DFCD-C130-4894-8918-B5C8F6D6FDB0:9100
+[38;5;211m[03bc6f38][0m[38;5;169m[AppiumDriver@e40f][0m New XCUITestDriver session created successfully, session 03bc6f38-92e7-4466-911d-8006f771689c added to master session list
+[38;5;211m[03bc6f38][0m[38;5;169m[AppiumDriver@e40f][0m Event 'newSessionStarted' logged at 1757049439262 (15:17:19 GMT+1000 (Australian Eastern Standard Time))
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Cached the protocol value 'W3C' for the new session 03bc6f38-92e7-4466-911d-8006f771689c
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Responding to client with driver.createSession() result: {"capabilities":{"webStorageEnabled":false,"locationContextEnabled":false,"browserName":"","platform":"MAC","javascriptEnabled":true,"databaseEnabled":false,"takesScreenshot":true,"networkConnectionEnabled":false,"platformName":"iOS","automationName":"XCUITest","deviceName":"iPhone 16 Pro","platformVersion":"18.6","app":"/Users/srividyadinesh/AppiumReactNatDemo/ios/build/Build/Products/Debug-iphonesimulator/AppiumReactNatDemo.app","newCommandTimeout":240,"autoAcceptAlerts":false,"shouldWaitForQuiescence":false,"sendKeyStrategy":"setValue","udid":"0C47DFCD-C130-4894-8918-B5C8F6D6FDB0"}}
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m<-- POST /session [39m[32m200[39m [90m16519 ms - 653[39m [90m[39m
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/03bc6f38-92e7-4466-911d-8006f771689c/element[39m [90m{"using":"accessibility id","value":"usernameInput"}[39m
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Calling AppiumDriver.findElement() with args: ["accessibility id","usernameInput","03bc6f38-92e7-4466-911d-8006f771689c"]
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Executing command 'findElement'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Valid locator strategies for this request: xpath, id, name, class name, -ios predicate string, -ios class chain, accessibility id, css selector
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Waiting up to 0 ms for condition
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Matched '/element' to command name 'findElement'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Proxying [POST /element] to [POST http://127.0.0.1:8100/session/D5C7A883-E9B1-4974-BC0C-6738DD073349/element] with body: {"using":"accessibility id","value":"usernameInput"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Got response with status 200: {"value":{"ELEMENT":"13000000-0000-0000-2DEB-000000000000","element-6066-11e4-a52e-4f735466cecf":"13000000-0000-0000-2DEB-000000000000"},"sessionId":"D5C7A883-E9B1-4974-BC0C-6738DD073349"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Responding to client with driver.findElement() result: {"element-6066-11e4-a52e-4f735466cecf":"13000000-0000-0000-2DEB-000000000000","ELEMENT":"13000000-0000-0000-2DEB-000000000000"}
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m<-- POST /session/03bc6f38-92e7-4466-911d-8006f771689c/element [39m[32m200[39m [90m171 ms - 137[39m [90m[39m
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m-->[39m [37mGET[39m [37m/session/03bc6f38-92e7-4466-911d-8006f771689c/element/13000000-0000-0000-2DEB-000000000000/displayed[39m [90m[39m
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Executing command 'proxyReqRes'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Matched '/session/03bc6f38-92e7-4466-911d-8006f771689c/element/13000000-0000-0000-2DEB-000000000000/displayed' to command name 'elementDisplayed'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Proxying [GET /session/03bc6f38-92e7-4466-911d-8006f771689c/element/13000000-0000-0000-2DEB-000000000000/displayed] to [GET http://127.0.0.1:8100/session/D5C7A883-E9B1-4974-BC0C-6738DD073349/element/13000000-0000-0000-2DEB-000000000000/displayed] with no body
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Got response with status 200: {"value":true,"sessionId":"D5C7A883-E9B1-4974-BC0C-6738DD073349"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Replacing sessionId D5C7A883-E9B1-4974-BC0C-6738DD073349 with 03bc6f38-92e7-4466-911d-8006f771689c
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m<-- GET /session/03bc6f38-92e7-4466-911d-8006f771689c/element/13000000-0000-0000-2DEB-000000000000/displayed [39m[32m200[39m [90m21 ms - 14[39m [90m[39m
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/03bc6f38-92e7-4466-911d-8006f771689c/element[39m [90m{"using":"accessibility id","value":"signUpLink"}[39m
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Calling AppiumDriver.findElement() with args: ["accessibility id","signUpLink","03bc6f38-92e7-4466-911d-8006f771689c"]
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Executing command 'findElement'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Valid locator strategies for this request: xpath, id, name, class name, -ios predicate string, -ios class chain, accessibility id, css selector
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Waiting up to 0 ms for condition
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Matched '/element' to command name 'findElement'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Proxying [POST /element] to [POST http://127.0.0.1:8100/session/D5C7A883-E9B1-4974-BC0C-6738DD073349/element] with body: {"using":"accessibility id","value":"signUpLink"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Got response with status 200: {"value":{"ELEMENT":"11000000-0000-0000-2DEB-000000000000","element-6066-11e4-a52e-4f735466cecf":"11000000-0000-0000-2DEB-000000000000"},"sessionId":"D5C7A883-E9B1-4974-BC0C-6738DD073349"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Responding to client with driver.findElement() result: {"element-6066-11e4-a52e-4f735466cecf":"11000000-0000-0000-2DEB-000000000000","ELEMENT":"11000000-0000-0000-2DEB-000000000000"}
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m<-- POST /session/03bc6f38-92e7-4466-911d-8006f771689c/element [39m[32m200[39m [90m26 ms - 137[39m [90m[39m
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/03bc6f38-92e7-4466-911d-8006f771689c/element/11000000-0000-0000-2DEB-000000000000/click[39m [90m{}[39m
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Executing command 'proxyReqRes'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Matched '/session/03bc6f38-92e7-4466-911d-8006f771689c/element/11000000-0000-0000-2DEB-000000000000/click' to command name 'click'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Proxying [POST /session/03bc6f38-92e7-4466-911d-8006f771689c/element/11000000-0000-0000-2DEB-000000000000/click] to [POST http://127.0.0.1:8100/session/D5C7A883-E9B1-4974-BC0C-6738DD073349/element/11000000-0000-0000-2DEB-000000000000/click] with body: {}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Got response with status 200: {"value":null,"sessionId":"D5C7A883-E9B1-4974-BC0C-6738DD073349"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Replacing sessionId D5C7A883-E9B1-4974-BC0C-6738DD073349 with 03bc6f38-92e7-4466-911d-8006f771689c
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m<-- POST /session/03bc6f38-92e7-4466-911d-8006f771689c/element/11000000-0000-0000-2DEB-000000000000/click [39m[32m200[39m [90m330 ms - 14[39m [90m[39m
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/03bc6f38-92e7-4466-911d-8006f771689c/element[39m [90m{"using":"accessibility id","value":"first_nameInput"}[39m
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Calling AppiumDriver.findElement() with args: ["accessibility id","first_nameInput","03bc6f38-92e7-4466-911d-8006f771689c"]
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Executing command 'findElement'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Valid locator strategies for this request: xpath, id, name, class name, -ios predicate string, -ios class chain, accessibility id, css selector
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Waiting up to 0 ms for condition
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Matched '/element' to command name 'findElement'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Proxying [POST /element] to [POST http://127.0.0.1:8100/session/D5C7A883-E9B1-4974-BC0C-6738DD073349/element] with body: {"using":"accessibility id","value":"first_nameInput"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Got response with status 200: {"value":{"ELEMENT":"21000000-0000-0000-2DEB-000000000000","element-6066-11e4-a52e-4f735466cecf":"21000000-0000-0000-2DEB-000000000000"},"sessionId":"D5C7A883-E9B1-4974-BC0C-6738DD073349"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Responding to client with driver.findElement() result: {"element-6066-11e4-a52e-4f735466cecf":"21000000-0000-0000-2DEB-000000000000","ELEMENT":"21000000-0000-0000-2DEB-000000000000"}
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m<-- POST /session/03bc6f38-92e7-4466-911d-8006f771689c/element [39m[32m200[39m [90m42 ms - 137[39m [90m[39m
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m-->[39m [37mGET[39m [37m/session/03bc6f38-92e7-4466-911d-8006f771689c/element/21000000-0000-0000-2DEB-000000000000/displayed[39m [90m[39m
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Executing command 'proxyReqRes'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Matched '/session/03bc6f38-92e7-4466-911d-8006f771689c/element/21000000-0000-0000-2DEB-000000000000/displayed' to command name 'elementDisplayed'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Proxying [GET /session/03bc6f38-92e7-4466-911d-8006f771689c/element/21000000-0000-0000-2DEB-000000000000/displayed] to [GET http://127.0.0.1:8100/session/D5C7A883-E9B1-4974-BC0C-6738DD073349/element/21000000-0000-0000-2DEB-000000000000/displayed] with no body
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Got response with status 200: {"value":true,"sessionId":"D5C7A883-E9B1-4974-BC0C-6738DD073349"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Replacing sessionId D5C7A883-E9B1-4974-BC0C-6738DD073349 with 03bc6f38-92e7-4466-911d-8006f771689c
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m<-- GET /session/03bc6f38-92e7-4466-911d-8006f771689c/element/21000000-0000-0000-2DEB-000000000000/displayed [39m[32m200[39m [90m22 ms - 14[39m [90m[39m
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/03bc6f38-92e7-4466-911d-8006f771689c/element[39m [90m{"using":"accessibility id","value":"first_nameInput"}[39m
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Calling AppiumDriver.findElement() with args: ["accessibility id","first_nameInput","03bc6f38-92e7-4466-911d-8006f771689c"]
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Executing command 'findElement'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Valid locator strategies for this request: xpath, id, name, class name, -ios predicate string, -ios class chain, accessibility id, css selector
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Waiting up to 0 ms for condition
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Matched '/element' to command name 'findElement'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Proxying [POST /element] to [POST http://127.0.0.1:8100/session/D5C7A883-E9B1-4974-BC0C-6738DD073349/element] with body: {"using":"accessibility id","value":"first_nameInput"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Got response with status 200: {"value":{"ELEMENT":"21000000-0000-0000-2DEB-000000000000","element-6066-11e4-a52e-4f735466cecf":"21000000-0000-0000-2DEB-000000000000"},"sessionId":"D5C7A883-E9B1-4974-BC0C-6738DD073349"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Responding to client with driver.findElement() result: {"element-6066-11e4-a52e-4f735466cecf":"21000000-0000-0000-2DEB-000000000000","ELEMENT":"21000000-0000-0000-2DEB-000000000000"}
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m<-- POST /session/03bc6f38-92e7-4466-911d-8006f771689c/element [39m[32m200[39m [90m32 ms - 137[39m [90m[39m
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m-->[39m [37mGET[39m [37m/session/03bc6f38-92e7-4466-911d-8006f771689c/element/21000000-0000-0000-2DEB-000000000000/displayed[39m [90m[39m
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Executing command 'proxyReqRes'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Matched '/session/03bc6f38-92e7-4466-911d-8006f771689c/element/21000000-0000-0000-2DEB-000000000000/displayed' to command name 'elementDisplayed'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Proxying [GET /session/03bc6f38-92e7-4466-911d-8006f771689c/element/21000000-0000-0000-2DEB-000000000000/displayed] to [GET http://127.0.0.1:8100/session/D5C7A883-E9B1-4974-BC0C-6738DD073349/element/21000000-0000-0000-2DEB-000000000000/displayed] with no body
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Got response with status 200: {"value":true,"sessionId":"D5C7A883-E9B1-4974-BC0C-6738DD073349"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Replacing sessionId D5C7A883-E9B1-4974-BC0C-6738DD073349 with 03bc6f38-92e7-4466-911d-8006f771689c
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m<-- GET /session/03bc6f38-92e7-4466-911d-8006f771689c/element/21000000-0000-0000-2DEB-000000000000/displayed [39m[32m200[39m [90m19 ms - 14[39m [90m[39m
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/03bc6f38-92e7-4466-911d-8006f771689c/element/21000000-0000-0000-2DEB-000000000000/clear[39m [90m{}[39m
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Calling AppiumDriver.clear() with args: ["21000000-0000-0000-2DEB-000000000000","03bc6f38-92e7-4466-911d-8006f771689c"]
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Executing command 'clear'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Matched '/element/21000000-0000-0000-2DEB-000000000000/clear' to command name 'clear'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Proxying [POST /element/21000000-0000-0000-2DEB-000000000000/clear] to [POST http://127.0.0.1:8100/session/D5C7A883-E9B1-4974-BC0C-6738DD073349/element/21000000-0000-0000-2DEB-000000000000/clear] with no body
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Got response with status 200: {"value":null,"sessionId":"D5C7A883-E9B1-4974-BC0C-6738DD073349"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Responding to client with driver.clear() result: null
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m<-- POST /session/03bc6f38-92e7-4466-911d-8006f771689c/element/21000000-0000-0000-2DEB-000000000000/clear [39m[32m200[39m [90m18 ms - 14[39m [90m[39m
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/03bc6f38-92e7-4466-911d-8006f771689c/element/21000000-0000-0000-2DEB-000000000000/clear[39m [90m{}[39m
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Calling AppiumDriver.clear() with args: ["21000000-0000-0000-2DEB-000000000000","03bc6f38-92e7-4466-911d-8006f771689c"]
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Executing command 'clear'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Matched '/element/21000000-0000-0000-2DEB-000000000000/clear' to command name 'clear'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Proxying [POST /element/21000000-0000-0000-2DEB-000000000000/clear] to [POST http://127.0.0.1:8100/session/D5C7A883-E9B1-4974-BC0C-6738DD073349/element/21000000-0000-0000-2DEB-000000000000/clear] with no body
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Got response with status 200: {"value":null,"sessionId":"D5C7A883-E9B1-4974-BC0C-6738DD073349"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Responding to client with driver.clear() result: null
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m<-- POST /session/03bc6f38-92e7-4466-911d-8006f771689c/element/21000000-0000-0000-2DEB-000000000000/clear [39m[32m200[39m [90m16 ms - 14[39m [90m[39m
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/03bc6f38-92e7-4466-911d-8006f771689c/element/21000000-0000-0000-2DEB-000000000000/value[39m [90m{"text":"First1757049439278"}[39m
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Calling AppiumDriver.setValue() with args: ["First1757049439278","21000000-0000-0000-2DEB-000000000000","03bc6f38-92e7-4466-911d-8006f771689c"]
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Executing command 'setValue'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Matched '/element/21000000-0000-0000-2DEB-000000000000/value' to command name 'setValue'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Added 'text' property to 'setValue' request body
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Proxying [POST /element/21000000-0000-0000-2DEB-000000000000/value] to [POST http://127.0.0.1:8100/session/D5C7A883-E9B1-4974-BC0C-6738DD073349/element/21000000-0000-0000-2DEB-000000000000/value] with body: {"value":["F","i","r","s","t","1","7","5","7","0","4","9","4","3","9","2","7","8"],"text":"First1757049439278"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Got response with status 200: {"value":null,"sessionId":"D5C7A883-E9B1-4974-BC0C-6738DD073349"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Responding to client with driver.setValue() result: null
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m<-- POST /session/03bc6f38-92e7-4466-911d-8006f771689c/element/21000000-0000-0000-2DEB-000000000000/value [39m[32m200[39m [90m1028 ms - 14[39m [90m[39m
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/03bc6f38-92e7-4466-911d-8006f771689c/element[39m [90m{"using":"accessibility id","value":"last_nameInput"}[39m
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Calling AppiumDriver.findElement() with args: ["accessibility id","last_nameInput","03bc6f38-92e7-4466-911d-8006f771689c"]
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Executing command 'findElement'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Valid locator strategies for this request: xpath, id, name, class name, -ios predicate string, -ios class chain, accessibility id, css selector
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Waiting up to 0 ms for condition
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Matched '/element' to command name 'findElement'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Proxying [POST /element] to [POST http://127.0.0.1:8100/session/D5C7A883-E9B1-4974-BC0C-6738DD073349/element] with body: {"using":"accessibility id","value":"last_nameInput"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Got response with status 200: {"value":{"ELEMENT":"23000000-0000-0000-2DEB-000000000000","element-6066-11e4-a52e-4f735466cecf":"23000000-0000-0000-2DEB-000000000000"},"sessionId":"D5C7A883-E9B1-4974-BC0C-6738DD073349"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Responding to client with driver.findElement() result: {"element-6066-11e4-a52e-4f735466cecf":"23000000-0000-0000-2DEB-000000000000","ELEMENT":"23000000-0000-0000-2DEB-000000000000"}
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m<-- POST /session/03bc6f38-92e7-4466-911d-8006f771689c/element [39m[32m200[39m [90m137 ms - 137[39m [90m[39m
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m-->[39m [37mGET[39m [37m/session/03bc6f38-92e7-4466-911d-8006f771689c/element/23000000-0000-0000-2DEB-000000000000/displayed[39m [90m[39m
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Executing command 'proxyReqRes'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Matched '/session/03bc6f38-92e7-4466-911d-8006f771689c/element/23000000-0000-0000-2DEB-000000000000/displayed' to command name 'elementDisplayed'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Proxying [GET /session/03bc6f38-92e7-4466-911d-8006f771689c/element/23000000-0000-0000-2DEB-000000000000/displayed] to [GET http://127.0.0.1:8100/session/D5C7A883-E9B1-4974-BC0C-6738DD073349/element/23000000-0000-0000-2DEB-000000000000/displayed] with no body
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Got response with status 200: {"value":true,"sessionId":"D5C7A883-E9B1-4974-BC0C-6738DD073349"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Replacing sessionId D5C7A883-E9B1-4974-BC0C-6738DD073349 with 03bc6f38-92e7-4466-911d-8006f771689c
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m<-- GET /session/03bc6f38-92e7-4466-911d-8006f771689c/element/23000000-0000-0000-2DEB-000000000000/displayed [39m[32m200[39m [90m32 ms - 14[39m [90m[39m
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/03bc6f38-92e7-4466-911d-8006f771689c/element/23000000-0000-0000-2DEB-000000000000/clear[39m [90m{}[39m
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Calling AppiumDriver.clear() with args: ["23000000-0000-0000-2DEB-000000000000","03bc6f38-92e7-4466-911d-8006f771689c"]
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Executing command 'clear'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Matched '/element/23000000-0000-0000-2DEB-000000000000/clear' to command name 'clear'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Proxying [POST /element/23000000-0000-0000-2DEB-000000000000/clear] to [POST http://127.0.0.1:8100/session/D5C7A883-E9B1-4974-BC0C-6738DD073349/element/23000000-0000-0000-2DEB-000000000000/clear] with no body
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Got response with status 200: {"value":null,"sessionId":"D5C7A883-E9B1-4974-BC0C-6738DD073349"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Responding to client with driver.clear() result: null
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m<-- POST /session/03bc6f38-92e7-4466-911d-8006f771689c/element/23000000-0000-0000-2DEB-000000000000/clear [39m[32m200[39m [90m30 ms - 14[39m [90m[39m
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/03bc6f38-92e7-4466-911d-8006f771689c/element/23000000-0000-0000-2DEB-000000000000/clear[39m [90m{}[39m
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Calling AppiumDriver.clear() with args: ["23000000-0000-0000-2DEB-000000000000","03bc6f38-92e7-4466-911d-8006f771689c"]
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Executing command 'clear'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Matched '/element/23000000-0000-0000-2DEB-000000000000/clear' to command name 'clear'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Proxying [POST /element/23000000-0000-0000-2DEB-000000000000/clear] to [POST http://127.0.0.1:8100/session/D5C7A883-E9B1-4974-BC0C-6738DD073349/element/23000000-0000-0000-2DEB-000000000000/clear] with no body
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Got response with status 200: {"value":null,"sessionId":"D5C7A883-E9B1-4974-BC0C-6738DD073349"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Responding to client with driver.clear() result: null
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m<-- POST /session/03bc6f38-92e7-4466-911d-8006f771689c/element/23000000-0000-0000-2DEB-000000000000/clear [39m[32m200[39m [90m29 ms - 14[39m [90m[39m
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/03bc6f38-92e7-4466-911d-8006f771689c/element/23000000-0000-0000-2DEB-000000000000/value[39m [90m{"text":"Last1757049439278"}[39m
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Calling AppiumDriver.setValue() with args: ["Last1757049439278","23000000-0000-0000-2DEB-000000000000","03bc6f38-92e7-4466-911d-8006f771689c"]
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Executing command 'setValue'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Matched '/element/23000000-0000-0000-2DEB-000000000000/value' to command name 'setValue'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Added 'text' property to 'setValue' request body
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Proxying [POST /element/23000000-0000-0000-2DEB-000000000000/value] to [POST http://127.0.0.1:8100/session/D5C7A883-E9B1-4974-BC0C-6738DD073349/element/23000000-0000-0000-2DEB-000000000000/value] with body: {"value":["L","a","s","t","1","7","5","7","0","4","9","4","3","9","2","7","8"],"text":"Last1757049439278"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Got response with status 200: {"value":null,"sessionId":"D5C7A883-E9B1-4974-BC0C-6738DD073349"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Responding to client with driver.setValue() result: null
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m<-- POST /session/03bc6f38-92e7-4466-911d-8006f771689c/element/23000000-0000-0000-2DEB-000000000000/value [39m[32m200[39m [90m964 ms - 14[39m [90m[39m
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/03bc6f38-92e7-4466-911d-8006f771689c/element[39m [90m{"using":"accessibility id","value":"emailInput"}[39m
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Calling AppiumDriver.findElement() with args: ["accessibility id","emailInput","03bc6f38-92e7-4466-911d-8006f771689c"]
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Executing command 'findElement'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Valid locator strategies for this request: xpath, id, name, class name, -ios predicate string, -ios class chain, accessibility id, css selector
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Waiting up to 0 ms for condition
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Matched '/element' to command name 'findElement'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Proxying [POST /element] to [POST http://127.0.0.1:8100/session/D5C7A883-E9B1-4974-BC0C-6738DD073349/element] with body: {"using":"accessibility id","value":"emailInput"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Got response with status 200: {"value":{"ELEMENT":"25000000-0000-0000-2DEB-000000000000","element-6066-11e4-a52e-4f735466cecf":"25000000-0000-0000-2DEB-000000000000"},"sessionId":"D5C7A883-E9B1-4974-BC0C-6738DD073349"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Responding to client with driver.findElement() result: {"element-6066-11e4-a52e-4f735466cecf":"25000000-0000-0000-2DEB-000000000000","ELEMENT":"25000000-0000-0000-2DEB-000000000000"}
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m<-- POST /session/03bc6f38-92e7-4466-911d-8006f771689c/element [39m[32m200[39m [90m79 ms - 137[39m [90m[39m
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m-->[39m [37mGET[39m [37m/session/03bc6f38-92e7-4466-911d-8006f771689c/element/25000000-0000-0000-2DEB-000000000000/displayed[39m [90m[39m
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Executing command 'proxyReqRes'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Matched '/session/03bc6f38-92e7-4466-911d-8006f771689c/element/25000000-0000-0000-2DEB-000000000000/displayed' to command name 'elementDisplayed'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Proxying [GET /session/03bc6f38-92e7-4466-911d-8006f771689c/element/25000000-0000-0000-2DEB-000000000000/displayed] to [GET http://127.0.0.1:8100/session/D5C7A883-E9B1-4974-BC0C-6738DD073349/element/25000000-0000-0000-2DEB-000000000000/displayed] with no body
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Got response with status 200: {"value":true,"sessionId":"D5C7A883-E9B1-4974-BC0C-6738DD073349"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Replacing sessionId D5C7A883-E9B1-4974-BC0C-6738DD073349 with 03bc6f38-92e7-4466-911d-8006f771689c
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m<-- GET /session/03bc6f38-92e7-4466-911d-8006f771689c/element/25000000-0000-0000-2DEB-000000000000/displayed [39m[32m200[39m [90m33 ms - 14[39m [90m[39m
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/03bc6f38-92e7-4466-911d-8006f771689c/element/25000000-0000-0000-2DEB-000000000000/clear[39m [90m{}[39m
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Calling AppiumDriver.clear() with args: ["25000000-0000-0000-2DEB-000000000000","03bc6f38-92e7-4466-911d-8006f771689c"]
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Executing command 'clear'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Matched '/element/25000000-0000-0000-2DEB-000000000000/clear' to command name 'clear'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Proxying [POST /element/25000000-0000-0000-2DEB-000000000000/clear] to [POST http://127.0.0.1:8100/session/D5C7A883-E9B1-4974-BC0C-6738DD073349/element/25000000-0000-0000-2DEB-000000000000/clear] with no body
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Got response with status 200: {"value":null,"sessionId":"D5C7A883-E9B1-4974-BC0C-6738DD073349"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Responding to client with driver.clear() result: null
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m<-- POST /session/03bc6f38-92e7-4466-911d-8006f771689c/element/25000000-0000-0000-2DEB-000000000000/clear [39m[32m200[39m [90m29 ms - 14[39m [90m[39m
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/03bc6f38-92e7-4466-911d-8006f771689c/element/25000000-0000-0000-2DEB-000000000000/clear[39m [90m{}[39m
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Calling AppiumDriver.clear() with args: ["25000000-0000-0000-2DEB-000000000000","03bc6f38-92e7-4466-911d-8006f771689c"]
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Executing command 'clear'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Matched '/element/25000000-0000-0000-2DEB-000000000000/clear' to command name 'clear'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Proxying [POST /element/25000000-0000-0000-2DEB-000000000000/clear] to [POST http://127.0.0.1:8100/session/D5C7A883-E9B1-4974-BC0C-6738DD073349/element/25000000-0000-0000-2DEB-000000000000/clear] with no body
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Got response with status 200: {"value":null,"sessionId":"D5C7A883-E9B1-4974-BC0C-6738DD073349"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Responding to client with driver.clear() result: null
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m<-- POST /session/03bc6f38-92e7-4466-911d-8006f771689c/element/25000000-0000-0000-2DEB-000000000000/clear [39m[32m200[39m [90m29 ms - 14[39m [90m[39m
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/03bc6f38-92e7-4466-911d-8006f771689c/element/25000000-0000-0000-2DEB-000000000000/value[39m [90m{"text":"test1757049439278@example.com"}[39m
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Calling AppiumDriver.setValue() with args: ["test1757049439278@example.com","25000000-0000-0000-2DEB-000000000000","03bc6f38-92e7-4466-911d-8006f771689c"]
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Executing command 'setValue'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Matched '/element/25000000-0000-0000-2DEB-000000000000/value' to command name 'setValue'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Added 'text' property to 'setValue' request body
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Proxying [POST /element/25000000-0000-0000-2DEB-000000000000/value] to [POST http://127.0.0.1:8100/session/D5C7A883-E9B1-4974-BC0C-6738DD073349/element/25000000-0000-0000-2DEB-000000000000/value] with body: {"value":["t","e","s","t","1","7","5","7","0","4","9","4","3","9","2","7","8","@","e","x","a","m","p","l","e",".","c","o","m"],"text":"test1757049439278@example.com"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Got response with status 200: {"value":null,"sessionId":"D5C7A883-E9B1-4974-BC0C-6738DD073349"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Responding to client with driver.setValue() result: null
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m<-- POST /session/03bc6f38-92e7-4466-911d-8006f771689c/element/25000000-0000-0000-2DEB-000000000000/value [39m[32m200[39m [90m1403 ms - 14[39m [90m[39m
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/03bc6f38-92e7-4466-911d-8006f771689c/element[39m [90m{"using":"accessibility id","value":"passwordInput"}[39m
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Calling AppiumDriver.findElement() with args: ["accessibility id","passwordInput","03bc6f38-92e7-4466-911d-8006f771689c"]
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Executing command 'findElement'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Valid locator strategies for this request: xpath, id, name, class name, -ios predicate string, -ios class chain, accessibility id, css selector
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Waiting up to 0 ms for condition
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Matched '/element' to command name 'findElement'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Proxying [POST /element] to [POST http://127.0.0.1:8100/session/D5C7A883-E9B1-4974-BC0C-6738DD073349/element] with body: {"using":"accessibility id","value":"passwordInput"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Got response with status 200: {"value":{"ELEMENT":"27000000-0000-0000-2DEB-000000000000","element-6066-11e4-a52e-4f735466cecf":"27000000-0000-0000-2DEB-000000000000"},"sessionId":"D5C7A883-E9B1-4974-BC0C-6738DD073349"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Responding to client with driver.findElement() result: {"element-6066-11e4-a52e-4f735466cecf":"27000000-0000-0000-2DEB-000000000000","ELEMENT":"27000000-0000-0000-2DEB-000000000000"}
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m<-- POST /session/03bc6f38-92e7-4466-911d-8006f771689c/element [39m[32m200[39m [90m85 ms - 137[39m [90m[39m
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m-->[39m [37mGET[39m [37m/session/03bc6f38-92e7-4466-911d-8006f771689c/element/27000000-0000-0000-2DEB-000000000000/displayed[39m [90m[39m
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Executing command 'proxyReqRes'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Matched '/session/03bc6f38-92e7-4466-911d-8006f771689c/element/27000000-0000-0000-2DEB-000000000000/displayed' to command name 'elementDisplayed'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Proxying [GET /session/03bc6f38-92e7-4466-911d-8006f771689c/element/27000000-0000-0000-2DEB-000000000000/displayed] to [GET http://127.0.0.1:8100/session/D5C7A883-E9B1-4974-BC0C-6738DD073349/element/27000000-0000-0000-2DEB-000000000000/displayed] with no body
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Got response with status 200: {"value":true,"sessionId":"D5C7A883-E9B1-4974-BC0C-6738DD073349"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Replacing sessionId D5C7A883-E9B1-4974-BC0C-6738DD073349 with 03bc6f38-92e7-4466-911d-8006f771689c
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m<-- GET /session/03bc6f38-92e7-4466-911d-8006f771689c/element/27000000-0000-0000-2DEB-000000000000/displayed [39m[32m200[39m [90m34 ms - 14[39m [90m[39m
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/03bc6f38-92e7-4466-911d-8006f771689c/element/27000000-0000-0000-2DEB-000000000000/clear[39m [90m{}[39m
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Calling AppiumDriver.clear() with args: ["27000000-0000-0000-2DEB-000000000000","03bc6f38-92e7-4466-911d-8006f771689c"]
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Executing command 'clear'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Matched '/element/27000000-0000-0000-2DEB-000000000000/clear' to command name 'clear'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Proxying [POST /element/27000000-0000-0000-2DEB-000000000000/clear] to [POST http://127.0.0.1:8100/session/D5C7A883-E9B1-4974-BC0C-6738DD073349/element/27000000-0000-0000-2DEB-000000000000/clear] with no body
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Got response with status 200: {"value":null,"sessionId":"D5C7A883-E9B1-4974-BC0C-6738DD073349"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Responding to client with driver.clear() result: null
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m<-- POST /session/03bc6f38-92e7-4466-911d-8006f771689c/element/27000000-0000-0000-2DEB-000000000000/clear [39m[32m200[39m [90m33 ms - 14[39m [90m[39m
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/03bc6f38-92e7-4466-911d-8006f771689c/element/27000000-0000-0000-2DEB-000000000000/clear[39m [90m{}[39m
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Calling AppiumDriver.clear() with args: ["27000000-0000-0000-2DEB-000000000000","03bc6f38-92e7-4466-911d-8006f771689c"]
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Executing command 'clear'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Matched '/element/27000000-0000-0000-2DEB-000000000000/clear' to command name 'clear'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Proxying [POST /element/27000000-0000-0000-2DEB-000000000000/clear] to [POST http://127.0.0.1:8100/session/D5C7A883-E9B1-4974-BC0C-6738DD073349/element/27000000-0000-0000-2DEB-000000000000/clear] with no body
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Got response with status 200: {"value":null,"sessionId":"D5C7A883-E9B1-4974-BC0C-6738DD073349"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Responding to client with driver.clear() result: null
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m<-- POST /session/03bc6f38-92e7-4466-911d-8006f771689c/element/27000000-0000-0000-2DEB-000000000000/clear [39m[32m200[39m [90m32 ms - 14[39m [90m[39m
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/03bc6f38-92e7-4466-911d-8006f771689c/element/27000000-0000-0000-2DEB-000000000000/value[39m [90m{"text":"Pass1757049439278"}[39m
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Calling AppiumDriver.setValue() with args: ["Pass1757049439278","27000000-0000-0000-2DEB-000000000000","03bc6f38-92e7-4466-911d-8006f771689c"]
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Executing command 'setValue'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Matched '/element/27000000-0000-0000-2DEB-000000000000/value' to command name 'setValue'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Added 'text' property to 'setValue' request body
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Proxying [POST /element/27000000-0000-0000-2DEB-000000000000/value] to [POST http://127.0.0.1:8100/session/D5C7A883-E9B1-4974-BC0C-6738DD073349/element/27000000-0000-0000-2DEB-000000000000/value] with body: {"value":["P","a","s","s","1","7","5","7","0","4","9","4","3","9","2","7","8"],"text":"Pass1757049439278"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Got response with status 200: {"value":null,"sessionId":"D5C7A883-E9B1-4974-BC0C-6738DD073349"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Responding to client with driver.setValue() result: null
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m<-- POST /session/03bc6f38-92e7-4466-911d-8006f771689c/element/27000000-0000-0000-2DEB-000000000000/value [39m[32m200[39m [90m964 ms - 14[39m [90m[39m
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/03bc6f38-92e7-4466-911d-8006f771689c/element[39m [90m{"using":"-ios class chain","value":"**/XCUIElementTypeKeyboard"}[39m
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Calling AppiumDriver.findElement() with args: ["-ios class chain","**/XCUIElementTypeKeyboard","03bc6f38-92e7-4466-911d-8006f771689c"]
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Executing command 'findElement'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Valid locator strategies for this request: xpath, id, name, class name, -ios predicate string, -ios class chain, accessibility id, css selector
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Waiting up to 0 ms for condition
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Matched '/element' to command name 'findElement'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Proxying [POST /element] to [POST http://127.0.0.1:8100/session/D5C7A883-E9B1-4974-BC0C-6738DD073349/element] with body: {"using":"class chain","value":"**/XCUIElementTypeKeyboard"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Got response with status 200: {"value":{"ELEMENT":"3B000000-0000-0000-2DEB-000000000000","element-6066-11e4-a52e-4f735466cecf":"3B000000-0000-0000-2DEB-000000000000"},"sessionId":"D5C7A883-E9B1-4974-BC0C-6738DD073349"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Responding to client with driver.findElement() result: {"element-6066-11e4-a52e-4f735466cecf":"3B000000-0000-0000-2DEB-000000000000","ELEMENT":"3B000000-0000-0000-2DEB-000000000000"}
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m<-- POST /session/03bc6f38-92e7-4466-911d-8006f771689c/element [39m[32m200[39m [90m60 ms - 137[39m [90m[39m
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m-->[39m [37mGET[39m [37m/session/03bc6f38-92e7-4466-911d-8006f771689c/element/3B000000-0000-0000-2DEB-000000000000/displayed[39m [90m[39m
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Executing command 'proxyReqRes'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Matched '/session/03bc6f38-92e7-4466-911d-8006f771689c/element/3B000000-0000-0000-2DEB-000000000000/displayed' to command name 'elementDisplayed'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Proxying [GET /session/03bc6f38-92e7-4466-911d-8006f771689c/element/3B000000-0000-0000-2DEB-000000000000/displayed] to [GET http://127.0.0.1:8100/session/D5C7A883-E9B1-4974-BC0C-6738DD073349/element/3B000000-0000-0000-2DEB-000000000000/displayed] with no body
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Got response with status 200: {"value":true,"sessionId":"D5C7A883-E9B1-4974-BC0C-6738DD073349"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Replacing sessionId D5C7A883-E9B1-4974-BC0C-6738DD073349 with 03bc6f38-92e7-4466-911d-8006f771689c
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m<-- GET /session/03bc6f38-92e7-4466-911d-8006f771689c/element/3B000000-0000-0000-2DEB-000000000000/displayed [39m[32m200[39m [90m30 ms - 14[39m [90m[39m
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/03bc6f38-92e7-4466-911d-8006f771689c/element[39m [90m{"using":"-ios predicate string","value":"type == \"XCUIElementTypeButton\" AND (name == \"Return\" OR label == \"Return\")"}[39m
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Calling AppiumDriver.findElement() with args: ["-ios predicate string","type == \"XCUIElementTypeButton\" AND (name == \"Return\" OR label == \"Return\")","03bc6f38-92e7-4466-911d-8006f771689c"]
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Executing command 'findElement'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Valid locator strategies for this request: xpath, id, name, class name, -ios predicate string, -ios class chain, accessibility id, css selector
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Waiting up to 0 ms for condition
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Matched '/element' to command name 'findElement'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Proxying [POST /element] to [POST http://127.0.0.1:8100/session/D5C7A883-E9B1-4974-BC0C-6738DD073349/element] with body: {"using":"predicate string","value":"type == \"XCUIElementTypeButton\" AND (name == \"Return\" OR label == \"Return\")"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Got response with status 200: {"value":{"ELEMENT":"C0000000-0000-0000-2DEB-000000000000","element-6066-11e4-a52e-4f735466cecf":"C0000000-0000-0000-2DEB-000000000000"},"sessionId":"D5C7A883-E9B1-4974-BC0C-6738DD073349"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Responding to client with driver.findElement() result: {"element-6066-11e4-a52e-4f735466cecf":"C0000000-0000-0000-2DEB-000000000000","ELEMENT":"C0000000-0000-0000-2DEB-000000000000"}
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m<-- POST /session/03bc6f38-92e7-4466-911d-8006f771689c/element [39m[32m200[39m [90m62 ms - 137[39m [90m[39m
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/03bc6f38-92e7-4466-911d-8006f771689c/elements[39m [90m{"using":"-ios predicate string","value":"type == \"XCUIElementTypeButton\" AND (name == \"Return\" OR label == \"Return\")"}[39m
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Calling AppiumDriver.findElements() with args: ["-ios predicate string","type == \"XCUIElementTypeButton\" AND (name == \"Return\" OR label == \"Return\")","03bc6f38-92e7-4466-911d-8006f771689c"]
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Executing command 'findElements'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Valid locator strategies for this request: xpath, id, name, class name, -ios predicate string, -ios class chain, accessibility id, css selector
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Waiting up to 0 ms for condition
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Matched '/elements' to command name 'findElements'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Proxying [POST /elements] to [POST http://127.0.0.1:8100/session/D5C7A883-E9B1-4974-BC0C-6738DD073349/elements] with body: {"using":"predicate string","value":"type == \"XCUIElementTypeButton\" AND (name == \"Return\" OR label == \"Return\")"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Got response with status 200: {"value":[{"ELEMENT":"C0000000-0000-0000-2DEB-000000000000","element-6066-11e4-a52e-4f735466cecf":"C0000000-0000-0000-2DEB-000000000000"}],"sessionId":"D5C7A883-E9B1-4974-BC0C-6738DD073349"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Responding to client with driver.findElements() result: [{"element-6066-11e4-a52e-4f735466cecf":"C0000000-0000-0000-2DEB-000000000000","ELEMENT":"C0000000-0000-0000-2DEB-000000000000"}]
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m<-- POST /session/03bc6f38-92e7-4466-911d-8006f771689c/elements [39m[32m200[39m [90m58 ms - 139[39m [90m[39m
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/03bc6f38-92e7-4466-911d-8006f771689c/element/C0000000-0000-0000-2DEB-000000000000/click[39m [90m{}[39m
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Executing command 'proxyReqRes'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Matched '/session/03bc6f38-92e7-4466-911d-8006f771689c/element/C0000000-0000-0000-2DEB-000000000000/click' to command name 'click'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Proxying [POST /session/03bc6f38-92e7-4466-911d-8006f771689c/element/C0000000-0000-0000-2DEB-000000000000/click] to [POST http://127.0.0.1:8100/session/D5C7A883-E9B1-4974-BC0C-6738DD073349/element/C0000000-0000-0000-2DEB-000000000000/click] with body: {}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Got response with status 200: {"value":null,"sessionId":"D5C7A883-E9B1-4974-BC0C-6738DD073349"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Replacing sessionId D5C7A883-E9B1-4974-BC0C-6738DD073349 with 03bc6f38-92e7-4466-911d-8006f771689c
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m<-- POST /session/03bc6f38-92e7-4466-911d-8006f771689c/element/C0000000-0000-0000-2DEB-000000000000/click [39m[32m200[39m [90m701 ms - 14[39m [90m[39m
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/03bc6f38-92e7-4466-911d-8006f771689c/element[39m [90m{"using":"accessibility id","value":"mobile_numberInput"}[39m
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Calling AppiumDriver.findElement() with args: ["accessibility id","mobile_numberInput","03bc6f38-92e7-4466-911d-8006f771689c"]
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Executing command 'findElement'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Valid locator strategies for this request: xpath, id, name, class name, -ios predicate string, -ios class chain, accessibility id, css selector
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Waiting up to 0 ms for condition
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Matched '/element' to command name 'findElement'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Proxying [POST /element] to [POST http://127.0.0.1:8100/session/D5C7A883-E9B1-4974-BC0C-6738DD073349/element] with body: {"using":"accessibility id","value":"mobile_numberInput"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Got response with status 200: {"value":{"ELEMENT":"29000000-0000-0000-2DEB-000000000000","element-6066-11e4-a52e-4f735466cecf":"29000000-0000-0000-2DEB-000000000000"},"sessionId":"D5C7A883-E9B1-4974-BC0C-6738DD073349"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Responding to client with driver.findElement() result: {"element-6066-11e4-a52e-4f735466cecf":"29000000-0000-0000-2DEB-000000000000","ELEMENT":"29000000-0000-0000-2DEB-000000000000"}
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m<-- POST /session/03bc6f38-92e7-4466-911d-8006f771689c/element [39m[32m200[39m [90m43 ms - 137[39m [90m[39m
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m-->[39m [37mGET[39m [37m/session/03bc6f38-92e7-4466-911d-8006f771689c/element/29000000-0000-0000-2DEB-000000000000/displayed[39m [90m[39m
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Executing command 'proxyReqRes'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Matched '/session/03bc6f38-92e7-4466-911d-8006f771689c/element/29000000-0000-0000-2DEB-000000000000/displayed' to command name 'elementDisplayed'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Proxying [GET /session/03bc6f38-92e7-4466-911d-8006f771689c/element/29000000-0000-0000-2DEB-000000000000/displayed] to [GET http://127.0.0.1:8100/session/D5C7A883-E9B1-4974-BC0C-6738DD073349/element/29000000-0000-0000-2DEB-000000000000/displayed] with no body
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Got response with status 200: {"value":true,"sessionId":"D5C7A883-E9B1-4974-BC0C-6738DD073349"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Replacing sessionId D5C7A883-E9B1-4974-BC0C-6738DD073349 with 03bc6f38-92e7-4466-911d-8006f771689c
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m<-- GET /session/03bc6f38-92e7-4466-911d-8006f771689c/element/29000000-0000-0000-2DEB-000000000000/displayed [39m[32m200[39m [90m22 ms - 14[39m [90m[39m
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/03bc6f38-92e7-4466-911d-8006f771689c/element/29000000-0000-0000-2DEB-000000000000/clear[39m [90m{}[39m
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Calling AppiumDriver.clear() with args: ["29000000-0000-0000-2DEB-000000000000","03bc6f38-92e7-4466-911d-8006f771689c"]
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Executing command 'clear'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Matched '/element/29000000-0000-0000-2DEB-000000000000/clear' to command name 'clear'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Proxying [POST /element/29000000-0000-0000-2DEB-000000000000/clear] to [POST http://127.0.0.1:8100/session/D5C7A883-E9B1-4974-BC0C-6738DD073349/element/29000000-0000-0000-2DEB-000000000000/clear] with no body
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Got response with status 200: {"value":null,"sessionId":"D5C7A883-E9B1-4974-BC0C-6738DD073349"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Responding to client with driver.clear() result: null
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m<-- POST /session/03bc6f38-92e7-4466-911d-8006f771689c/element/29000000-0000-0000-2DEB-000000000000/clear [39m[32m200[39m [90m19 ms - 14[39m [90m[39m
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/03bc6f38-92e7-4466-911d-8006f771689c/element/29000000-0000-0000-2DEB-000000000000/clear[39m [90m{}[39m
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Calling AppiumDriver.clear() with args: ["29000000-0000-0000-2DEB-000000000000","03bc6f38-92e7-4466-911d-8006f771689c"]
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Executing command 'clear'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Matched '/element/29000000-0000-0000-2DEB-000000000000/clear' to command name 'clear'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Proxying [POST /element/29000000-0000-0000-2DEB-000000000000/clear] to [POST http://127.0.0.1:8100/session/D5C7A883-E9B1-4974-BC0C-6738DD073349/element/29000000-0000-0000-2DEB-000000000000/clear] with no body
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Got response with status 200: {"value":null,"sessionId":"D5C7A883-E9B1-4974-BC0C-6738DD073349"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Responding to client with driver.clear() result: null
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m<-- POST /session/03bc6f38-92e7-4466-911d-8006f771689c/element/29000000-0000-0000-2DEB-000000000000/clear [39m[32m200[39m [90m18 ms - 14[39m [90m[39m
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/03bc6f38-92e7-4466-911d-8006f771689c/element/29000000-0000-0000-2DEB-000000000000/value[39m [90m{"text":"0488419041"}[39m
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Calling AppiumDriver.setValue() with args: ["0488419041","29000000-0000-0000-2DEB-000000000000","03bc6f38-92e7-4466-911d-8006f771689c"]
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Executing command 'setValue'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Matched '/element/29000000-0000-0000-2DEB-000000000000/value' to command name 'setValue'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Added 'text' property to 'setValue' request body
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Proxying [POST /element/29000000-0000-0000-2DEB-000000000000/value] to [POST http://127.0.0.1:8100/session/D5C7A883-E9B1-4974-BC0C-6738DD073349/element/29000000-0000-0000-2DEB-000000000000/value] with body: {"value":["0","4","8","8","4","1","9","0","4","1"],"text":"0488419041"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Got response with status 200: {"value":null,"sessionId":"D5C7A883-E9B1-4974-BC0C-6738DD073349"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Responding to client with driver.setValue() result: null
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m<-- POST /session/03bc6f38-92e7-4466-911d-8006f771689c/element/29000000-0000-0000-2DEB-000000000000/value [39m[32m200[39m [90m1188 ms - 14[39m [90m[39m
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/03bc6f38-92e7-4466-911d-8006f771689c/element[39m [90m{"using":"-ios class chain","value":"**/XCUIElementTypeKeyboard"}[39m
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Calling AppiumDriver.findElement() with args: ["-ios class chain","**/XCUIElementTypeKeyboard","03bc6f38-92e7-4466-911d-8006f771689c"]
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Executing command 'findElement'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Valid locator strategies for this request: xpath, id, name, class name, -ios predicate string, -ios class chain, accessibility id, css selector
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Waiting up to 0 ms for condition
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Matched '/element' to command name 'findElement'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Proxying [POST /element] to [POST http://127.0.0.1:8100/session/D5C7A883-E9B1-4974-BC0C-6738DD073349/element] with body: {"using":"class chain","value":"**/XCUIElementTypeKeyboard"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Got response with status 200: {"value":{"ELEMENT":"3B000000-0000-0000-2DEB-000000000000","element-6066-11e4-a52e-4f735466cecf":"3B000000-0000-0000-2DEB-000000000000"},"sessionId":"D5C7A883-E9B1-4974-BC0C-6738DD073349"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Responding to client with driver.findElement() result: {"element-6066-11e4-a52e-4f735466cecf":"3B000000-0000-0000-2DEB-000000000000","ELEMENT":"3B000000-0000-0000-2DEB-000000000000"}
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m<-- POST /session/03bc6f38-92e7-4466-911d-8006f771689c/element [39m[32m200[39m [90m54 ms - 137[39m [90m[39m
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m-->[39m [37mGET[39m [37m/session/03bc6f38-92e7-4466-911d-8006f771689c/element/3B000000-0000-0000-2DEB-000000000000/displayed[39m [90m[39m
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Executing command 'proxyReqRes'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Matched '/session/03bc6f38-92e7-4466-911d-8006f771689c/element/3B000000-0000-0000-2DEB-000000000000/displayed' to command name 'elementDisplayed'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Proxying [GET /session/03bc6f38-92e7-4466-911d-8006f771689c/element/3B000000-0000-0000-2DEB-000000000000/displayed] to [GET http://127.0.0.1:8100/session/D5C7A883-E9B1-4974-BC0C-6738DD073349/element/3B000000-0000-0000-2DEB-000000000000/displayed] with no body
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Got response with status 200: {"value":true,"sessionId":"D5C7A883-E9B1-4974-BC0C-6738DD073349"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Replacing sessionId D5C7A883-E9B1-4974-BC0C-6738DD073349 with 03bc6f38-92e7-4466-911d-8006f771689c
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m<-- GET /session/03bc6f38-92e7-4466-911d-8006f771689c/element/3B000000-0000-0000-2DEB-000000000000/displayed [39m[32m200[39m [90m29 ms - 14[39m [90m[39m
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/03bc6f38-92e7-4466-911d-8006f771689c/element[39m [90m{"using":"-ios predicate string","value":"type == \"XCUIElementTypeButton\" AND (name == \"Return\" OR label == \"Return\")"}[39m
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Calling AppiumDriver.findElement() with args: ["-ios predicate string","type == \"XCUIElementTypeButton\" AND (name == \"Return\" OR label == \"Return\")","03bc6f38-92e7-4466-911d-8006f771689c"]
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Executing command 'findElement'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Valid locator strategies for this request: xpath, id, name, class name, -ios predicate string, -ios class chain, accessibility id, css selector
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Waiting up to 0 ms for condition
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Matched '/element' to command name 'findElement'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Proxying [POST /element] to [POST http://127.0.0.1:8100/session/D5C7A883-E9B1-4974-BC0C-6738DD073349/element] with body: {"using":"predicate string","value":"type == \"XCUIElementTypeButton\" AND (name == \"Return\" OR label == \"Return\")"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Got response with status 200: {"value":{"ELEMENT":"1E010000-0000-0000-2DEB-000000000000","element-6066-11e4-a52e-4f735466cecf":"1E010000-0000-0000-2DEB-000000000000"},"sessionId":"D5C7A883-E9B1-4974-BC0C-6738DD073349"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Responding to client with driver.findElement() result: {"element-6066-11e4-a52e-4f735466cecf":"1E010000-0000-0000-2DEB-000000000000","ELEMENT":"1E010000-0000-0000-2DEB-000000000000"}
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m<-- POST /session/03bc6f38-92e7-4466-911d-8006f771689c/element [39m[32m200[39m [90m59 ms - 137[39m [90m[39m
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/03bc6f38-92e7-4466-911d-8006f771689c/elements[39m [90m{"using":"-ios predicate string","value":"type == \"XCUIElementTypeButton\" AND (name == \"Return\" OR label == \"Return\")"}[39m
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Calling AppiumDriver.findElements() with args: ["-ios predicate string","type == \"XCUIElementTypeButton\" AND (name == \"Return\" OR label == \"Return\")","03bc6f38-92e7-4466-911d-8006f771689c"]
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Executing command 'findElements'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Valid locator strategies for this request: xpath, id, name, class name, -ios predicate string, -ios class chain, accessibility id, css selector
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Waiting up to 0 ms for condition
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Matched '/elements' to command name 'findElements'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Proxying [POST /elements] to [POST http://127.0.0.1:8100/session/D5C7A883-E9B1-4974-BC0C-6738DD073349/elements] with body: {"using":"predicate string","value":"type == \"XCUIElementTypeButton\" AND (name == \"Return\" OR label == \"Return\")"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Got response with status 200: {"value":[{"ELEMENT":"1E010000-0000-0000-2DEB-000000000000","element-6066-11e4-a52e-4f735466cecf":"1E010000-0000-0000-2DEB-000000000000"}],"sessionId":"D5C7A883-E9B1-4974-BC0C-6738DD073349"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Responding to client with driver.findElements() result: [{"element-6066-11e4-a52e-4f735466cecf":"1E010000-0000-0000-2DEB-000000000000","ELEMENT":"1E010000-0000-0000-2DEB-000000000000"}]
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m<-- POST /session/03bc6f38-92e7-4466-911d-8006f771689c/elements [39m[32m200[39m [90m57 ms - 139[39m [90m[39m
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/03bc6f38-92e7-4466-911d-8006f771689c/element/1E010000-0000-0000-2DEB-000000000000/click[39m [90m{}[39m
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Executing command 'proxyReqRes'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Matched '/session/03bc6f38-92e7-4466-911d-8006f771689c/element/1E010000-0000-0000-2DEB-000000000000/click' to command name 'click'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Proxying [POST /session/03bc6f38-92e7-4466-911d-8006f771689c/element/1E010000-0000-0000-2DEB-000000000000/click] to [POST http://127.0.0.1:8100/session/D5C7A883-E9B1-4974-BC0C-6738DD073349/element/1E010000-0000-0000-2DEB-000000000000/click] with body: {}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Got response with status 200: {"value":null,"sessionId":"D5C7A883-E9B1-4974-BC0C-6738DD073349"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Replacing sessionId D5C7A883-E9B1-4974-BC0C-6738DD073349 with 03bc6f38-92e7-4466-911d-8006f771689c
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m<-- POST /session/03bc6f38-92e7-4466-911d-8006f771689c/element/1E010000-0000-0000-2DEB-000000000000/click [39m[32m200[39m [90m701 ms - 14[39m [90m[39m
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/03bc6f38-92e7-4466-911d-8006f771689c/element[39m [90m{"using":"-ios class chain","value":"**/XCUIElementTypeKeyboard"}[39m
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Calling AppiumDriver.findElement() with args: ["-ios class chain","**/XCUIElementTypeKeyboard","03bc6f38-92e7-4466-911d-8006f771689c"]
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Executing command 'findElement'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Valid locator strategies for this request: xpath, id, name, class name, -ios predicate string, -ios class chain, accessibility id, css selector
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Waiting up to 0 ms for condition
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Matched '/element' to command name 'findElement'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Proxying [POST /element] to [POST http://127.0.0.1:8100/session/D5C7A883-E9B1-4974-BC0C-6738DD073349/element] with body: {"using":"class chain","value":"**/XCUIElementTypeKeyboard"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Got response with status 404: {"value":{"error":"no such element","message":"unable to find an element using 'class chain', value '**/XCUIElementTypeKeyboard'","traceback":"(\n\t0   WebDriverAgentLib                   0x000000010924feb4 FBNoSuchElementErrorResponseForRequest + 252\n\t1   WebDriverAgentLib                   0x000000010924fcd8 +[FBFindElementCommands handleFindElement:] + 344\n\t2   WebDriverAgentLib                   0x0000000109211edc -[FBRoute_TargetAction mountRequest:intoResponse:] + 168\n\t3   WebDriverAgentLib                   0x00000001091fae74 __37-[FBWebServer registerRouteHandlers:]_block_invoke + 428\n\t4   WebDriverAgentLib                   0x0000000109234178 -[RoutingHTTPServer handleRoute:withRequest:response:] + 168\n\t5   WebDriverAgentLib                   0x0000000109234c6c __72-[RoutingHTTPServer routeMethod:withPath:parameters:request:connection:]_block_invoke + 64\n\t6   libdispatch.dylib                   0x0000000180197278 _dispatch_client_callout + 12\n\t7   libdispatch.dylib                   ...
+[38;5;211m[03bc6f38][0m[38;5;123m[W3C][0m Matched W3C error code 'no such element' to NoSuchElementError
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Encountered internal error running command: NoSuchElementError: An element could not be located on the page using the given search parameters.
+    at XCUITestDriver.doNativeFind (/Users/srividyadinesh/AppiumReactNatDemo/node_modules/appium-xcuitest-driver/lib/commands/find.js:143:13)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at XCUITestDriver.findNativeElementOrElements (/Users/srividyadinesh/AppiumReactNatDemo/node_modules/appium-xcuitest-driver/lib/commands/find.js:97:12)
+    at XCUITestDriver.findElOrEls (/Users/srividyadinesh/AppiumReactNatDemo/node_modules/appium-xcuitest-driver/lib/commands/find.js:24:14)
+    at XCUITestDriver.findElOrElsWithProcessing (/Users/srividyadinesh/AppiumReactNatDemo/node_modules/@appium/base-driver/lib/basedriver/commands/find.ts:60:12)
+    at XCUITestDriver.findElement (/Users/srividyadinesh/AppiumReactNatDemo/node_modules/@appium/base-driver/lib/basedriver/commands/find.ts:75:12)
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m<-- POST /session/03bc6f38-92e7-4466-911d-8006f771689c/element [39m[33m404[39m [90m43 ms - 1071[39m [90m[39m
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/03bc6f38-92e7-4466-911d-8006f771689c/element[39m [90m{"using":"-ios class chain","value":"**/XCUIElementTypeKeyboard"}[39m
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Calling AppiumDriver.findElement() with args: ["-ios class chain","**/XCUIElementTypeKeyboard","03bc6f38-92e7-4466-911d-8006f771689c"]
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Executing command 'findElement'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Valid locator strategies for this request: xpath, id, name, class name, -ios predicate string, -ios class chain, accessibility id, css selector
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Waiting up to 0 ms for condition
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Matched '/element' to command name 'findElement'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Proxying [POST /element] to [POST http://127.0.0.1:8100/session/D5C7A883-E9B1-4974-BC0C-6738DD073349/element] with body: {"using":"class chain","value":"**/XCUIElementTypeKeyboard"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Got response with status 404: {"value":{"error":"no such element","message":"unable to find an element using 'class chain', value '**/XCUIElementTypeKeyboard'","traceback":"(\n\t0   WebDriverAgentLib                   0x000000010924feb4 FBNoSuchElementErrorResponseForRequest + 252\n\t1   WebDriverAgentLib                   0x000000010924fcd8 +[FBFindElementCommands handleFindElement:] + 344\n\t2   WebDriverAgentLib                   0x0000000109211edc -[FBRoute_TargetAction mountRequest:intoResponse:] + 168\n\t3   WebDriverAgentLib                   0x00000001091fae74 __37-[FBWebServer registerRouteHandlers:]_block_invoke + 428\n\t4   WebDriverAgentLib                   0x0000000109234178 -[RoutingHTTPServer handleRoute:withRequest:response:] + 168\n\t5   WebDriverAgentLib                   0x0000000109234c6c __72-[RoutingHTTPServer routeMethod:withPath:parameters:request:connection:]_block_invoke + 64\n\t6   libdispatch.dylib                   0x0000000180197278 _dispatch_client_callout + 12\n\t7   libdispatch.dylib                   ...
+[38;5;211m[03bc6f38][0m[38;5;123m[W3C][0m Matched W3C error code 'no such element' to NoSuchElementError
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Encountered internal error running command: NoSuchElementError: An element could not be located on the page using the given search parameters.
+    at XCUITestDriver.doNativeFind (/Users/srividyadinesh/AppiumReactNatDemo/node_modules/appium-xcuitest-driver/lib/commands/find.js:143:13)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at XCUITestDriver.findNativeElementOrElements (/Users/srividyadinesh/AppiumReactNatDemo/node_modules/appium-xcuitest-driver/lib/commands/find.js:97:12)
+    at XCUITestDriver.findElOrEls (/Users/srividyadinesh/AppiumReactNatDemo/node_modules/appium-xcuitest-driver/lib/commands/find.js:24:14)
+    at XCUITestDriver.findElOrElsWithProcessing (/Users/srividyadinesh/AppiumReactNatDemo/node_modules/@appium/base-driver/lib/basedriver/commands/find.ts:60:12)
+    at XCUITestDriver.findElement (/Users/srividyadinesh/AppiumReactNatDemo/node_modules/@appium/base-driver/lib/basedriver/commands/find.ts:75:12)
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m<-- POST /session/03bc6f38-92e7-4466-911d-8006f771689c/element [39m[33m404[39m [90m17 ms - 1071[39m [90m[39m
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/03bc6f38-92e7-4466-911d-8006f771689c/element[39m [90m{"using":"accessibility id","value":"registerButton"}[39m
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Calling AppiumDriver.findElement() with args: ["accessibility id","registerButton","03bc6f38-92e7-4466-911d-8006f771689c"]
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Executing command 'findElement'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Valid locator strategies for this request: xpath, id, name, class name, -ios predicate string, -ios class chain, accessibility id, css selector
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Waiting up to 0 ms for condition
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Matched '/element' to command name 'findElement'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Proxying [POST /element] to [POST http://127.0.0.1:8100/session/D5C7A883-E9B1-4974-BC0C-6738DD073349/element] with body: {"using":"accessibility id","value":"registerButton"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Got response with status 200: {"value":{"ELEMENT":"1F000000-0000-0000-2DEB-000000000000","element-6066-11e4-a52e-4f735466cecf":"1F000000-0000-0000-2DEB-000000000000"},"sessionId":"D5C7A883-E9B1-4974-BC0C-6738DD073349"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Responding to client with driver.findElement() result: {"element-6066-11e4-a52e-4f735466cecf":"1F000000-0000-0000-2DEB-000000000000","ELEMENT":"1F000000-0000-0000-2DEB-000000000000"}
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m<-- POST /session/03bc6f38-92e7-4466-911d-8006f771689c/element [39m[32m200[39m [90m37 ms - 137[39m [90m[39m
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/03bc6f38-92e7-4466-911d-8006f771689c/element/1F000000-0000-0000-2DEB-000000000000/click[39m [90m{}[39m
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Executing command 'proxyReqRes'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Matched '/session/03bc6f38-92e7-4466-911d-8006f771689c/element/1F000000-0000-0000-2DEB-000000000000/click' to command name 'click'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Proxying [POST /session/03bc6f38-92e7-4466-911d-8006f771689c/element/1F000000-0000-0000-2DEB-000000000000/click] to [POST http://127.0.0.1:8100/session/D5C7A883-E9B1-4974-BC0C-6738DD073349/element/1F000000-0000-0000-2DEB-000000000000/click] with body: {}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Got response with status 200: {"value":null,"sessionId":"D5C7A883-E9B1-4974-BC0C-6738DD073349"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Replacing sessionId D5C7A883-E9B1-4974-BC0C-6738DD073349 with 03bc6f38-92e7-4466-911d-8006f771689c
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m<-- POST /session/03bc6f38-92e7-4466-911d-8006f771689c/element/1F000000-0000-0000-2DEB-000000000000/click [39m[32m200[39m [90m632 ms - 14[39m [90m[39m
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m-->[39m [37mGET[39m [37m/session/03bc6f38-92e7-4466-911d-8006f771689c/alert/text[39m [90m[39m
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Calling AppiumDriver.getAlertText() with args: ["03bc6f38-92e7-4466-911d-8006f771689c"]
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Executing command 'getAlertText'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Matched '/alert/text' to command name 'getAlertText'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Proxying [GET /alert/text] to [GET http://127.0.0.1:8100/session/D5C7A883-E9B1-4974-BC0C-6738DD073349/alert/text] with no body
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Got response with status 200: {"value":"Success\nRegistration successful","sessionId":"D5C7A883-E9B1-4974-BC0C-6738DD073349"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Responding to client with driver.getAlertText() result: "Success\nRegistration successful"
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m<-- GET /session/03bc6f38-92e7-4466-911d-8006f771689c/alert/text [39m[32m200[39m [90m124 ms - 44[39m [90m[39m
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m-->[39m [37mGET[39m [37m/session/03bc6f38-92e7-4466-911d-8006f771689c/alert/text[39m [90m[39m
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Calling AppiumDriver.getAlertText() with args: ["03bc6f38-92e7-4466-911d-8006f771689c"]
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Executing command 'getAlertText'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Matched '/alert/text' to command name 'getAlertText'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Proxying [GET /alert/text] to [GET http://127.0.0.1:8100/session/D5C7A883-E9B1-4974-BC0C-6738DD073349/alert/text] with no body
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Got response with status 200: {"value":"Success\nRegistration successful","sessionId":"D5C7A883-E9B1-4974-BC0C-6738DD073349"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Responding to client with driver.getAlertText() result: "Success\nRegistration successful"
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m<-- GET /session/03bc6f38-92e7-4466-911d-8006f771689c/alert/text [39m[32m200[39m [90m85 ms - 44[39m [90m[39m
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/03bc6f38-92e7-4466-911d-8006f771689c/alert/accept[39m [90m{}[39m
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Calling AppiumDriver.postAcceptAlert() with args: ["03bc6f38-92e7-4466-911d-8006f771689c"]
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Executing command 'postAcceptAlert'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Matched '/alert/accept' to command name 'postAcceptAlert'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Proxying [POST /alert/accept] to [POST http://127.0.0.1:8100/session/D5C7A883-E9B1-4974-BC0C-6738DD073349/alert/accept] with body: {}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Got response with status 200: {"value":null,"sessionId":"D5C7A883-E9B1-4974-BC0C-6738DD073349"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Responding to client with driver.postAcceptAlert() result: null
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m<-- POST /session/03bc6f38-92e7-4466-911d-8006f771689c/alert/accept [39m[32m200[39m [90m648 ms - 14[39m [90m[39m
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m-->[39m [37mGET[39m [37m/session/03bc6f38-92e7-4466-911d-8006f771689c/window/rect[39m [90m[39m
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Calling AppiumDriver.getWindowRect() with args: ["03bc6f38-92e7-4466-911d-8006f771689c"]
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Executing command 'getWindowRect'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Matched '/window/rect' to command name 'getWindowRect'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Proxying [GET /window/rect] to [GET http://127.0.0.1:8100/session/D5C7A883-E9B1-4974-BC0C-6738DD073349/window/rect] with no body
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Got response with status 200: {"value":{"y":0,"x":0,"width":402,"height":874},"sessionId":"D5C7A883-E9B1-4974-BC0C-6738DD073349"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Responding to client with driver.getWindowRect() result: {"y":0,"x":0,"width":402,"height":874}
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m<-- GET /session/03bc6f38-92e7-4466-911d-8006f771689c/window/rect [39m[32m200[39m [90m25 ms - 48[39m [90m[39m
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/03bc6f38-92e7-4466-911d-8006f771689c/actions[39m [90m{"actions":[{"type":"pointer","id":"finger1","parameters":{"pointerType":"touch"},"actions":[{"type":"pointerMove","duration":0,"x":2,"y":437},{"type":"pointerDown","button":0},{"type":"pointerMove","duration":420,"x":320,"y":437},{"type":"pointerUp","button":0}]}]}[39m
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Calling AppiumDriver.performActions() with args: [[{"type":"pointer","id":"finger1","parameters":{"pointerType":"touch"},"actions":[{"type":"pointerMove","duration":0,"x":2,"y":437},{"type":"pointerDown","button":0},{"type":"pointerMove","duration":420,"x":320,"y":437},{"type":"pointerUp","button":0}]}],"03bc6f38-92e7-4466-911d-8006f771689c"]
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Executing command 'performActions'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Received the following W3C actions: [
+  {
+    "type": "pointer",
+    "id": "finger1",
+    "parameters": {
+      "pointerType": "touch"
+    },
+    "actions": [
+      {
+        "type": "pointerMove",
+        "duration": 0,
+        "x": 2,
+        "y": 437
+      },
+      {
+        "type": "pointerDown",
+        "button": 0
+      },
+      {
+        "type": "pointerMove",
+        "duration": 420,
+        "x": 320,
+        "y": 437
+      },
+      {
+        "type": "pointerUp",
+        "button": 0
+      }
+    ]
+  }
+]
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Preprocessed actions: [
+  {
+    "type": "pointer",
+    "id": "finger1",
+    "parameters": {
+      "pointerType": "touch"
+    },
+    "actions": [
+      {
+        "type": "pointerMove",
+        "duration": 0,
+        "x": 2,
+        "y": 437
+      },
+      {
+        "type": "pointerDown",
+        "button": 0
+      },
+      {
+        "type": "pointerMove",
+        "duration": 420,
+        "x": 320,
+        "y": 437
+      },
+      {
+        "type": "pointerUp",
+        "button": 0
+      }
+    ]
+  }
+]
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Matched '/actions' to command name 'performActions'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Proxying [POST /actions] to [POST http://127.0.0.1:8100/session/D5C7A883-E9B1-4974-BC0C-6738DD073349/actions] with body: {"actions":[{"type":"pointer","id":"finger1","parameters":{"pointerType":"touch"},"actions":[{"type":"pointerMove","duration":0,"x":2,"y":437},{"type":"pointerDown","button":0},{"type":"pointerMove","duration":420,"x":320,"y":437},{"type":"pointerUp","button":0}]}]}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Got response with status 200: {"value":null,"sessionId":"D5C7A883-E9B1-4974-BC0C-6738DD073349"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Responding to client with driver.performActions() result: null
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m<-- POST /session/03bc6f38-92e7-4466-911d-8006f771689c/actions [39m[32m200[39m [90m778 ms - 14[39m [90m[39m
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m-->[39m [37mDELETE[39m [37m/session/03bc6f38-92e7-4466-911d-8006f771689c/actions[39m [90m[39m
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Calling AppiumDriver.releaseActions() with args: ["03bc6f38-92e7-4466-911d-8006f771689c"]
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Executing command 'releaseActions'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m On this platform, releaseActions is a no-op
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Responding to client with driver.releaseActions() result: null
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m<-- DELETE /session/03bc6f38-92e7-4466-911d-8006f771689c/actions [39m[32m200[39m [90m1 ms - 14[39m [90m[39m
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/03bc6f38-92e7-4466-911d-8006f771689c/back[39m [90m{}[39m
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Calling AppiumDriver.back() with args: ["03bc6f38-92e7-4466-911d-8006f771689c"]
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Executing command 'back'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Waiting up to 0 ms for condition
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Matched '/element' to command name 'findElement'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Proxying [POST /element] to [POST http://127.0.0.1:8100/session/D5C7A883-E9B1-4974-BC0C-6738DD073349/element] with body: {"using":"class name","value":"XCUIElementTypeNavigationBar"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Got response with status 404: {"value":{"error":"no such element","message":"unable to find an element using 'class name', value 'XCUIElementTypeNavigationBar'","traceback":"(\n\t0   WebDriverAgentLib                   0x000000010924feb4 FBNoSuchElementErrorResponseForRequest + 252\n\t1   WebDriverAgentLib                   0x000000010924fcd8 +[FBFindElementCommands handleFindElement:] + 344\n\t2   WebDriverAgentLib                   0x0000000109211edc -[FBRoute_TargetAction mountRequest:intoResponse:] + 168\n\t3   WebDriverAgentLib                   0x00000001091fae74 __37-[FBWebServer registerRouteHandlers:]_block_invoke + 428\n\t4   WebDriverAgentLib                   0x0000000109234178 -[RoutingHTTPServer handleRoute:withRequest:response:] + 168\n\t5   WebDriverAgentLib                   0x0000000109234c6c __72-[RoutingHTTPServer routeMethod:withPath:parameters:request:connection:]_block_invoke + 64\n\t6   libdispatch.dylib                   0x0000000180197278 _dispatch_client_callout + 12\n\t7   libdispatch.dylib                  ...
+[38;5;211m[03bc6f38][0m[38;5;123m[W3C][0m Matched W3C error code 'no such element' to NoSuchElementError
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Unable to find navigation bar and back button: An element could not be located on the page using the given search parameters.
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Responding to client with driver.back() result: null
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m<-- POST /session/03bc6f38-92e7-4466-911d-8006f771689c/back [39m[32m200[39m [90m18 ms - 14[39m [90m[39m
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/03bc6f38-92e7-4466-911d-8006f771689c/element[39m [90m{"using":"accessibility id","value":"usernameInput"}[39m
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Calling AppiumDriver.findElement() with args: ["accessibility id","usernameInput","03bc6f38-92e7-4466-911d-8006f771689c"]
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Executing command 'findElement'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Valid locator strategies for this request: xpath, id, name, class name, -ios predicate string, -ios class chain, accessibility id, css selector
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Waiting up to 0 ms for condition
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Matched '/element' to command name 'findElement'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Proxying [POST /element] to [POST http://127.0.0.1:8100/session/D5C7A883-E9B1-4974-BC0C-6738DD073349/element] with body: {"using":"accessibility id","value":"usernameInput"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Got response with status 200: {"value":{"ELEMENT":"4A010000-0000-0000-2DEB-000000000000","element-6066-11e4-a52e-4f735466cecf":"4A010000-0000-0000-2DEB-000000000000"},"sessionId":"D5C7A883-E9B1-4974-BC0C-6738DD073349"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Responding to client with driver.findElement() result: {"element-6066-11e4-a52e-4f735466cecf":"4A010000-0000-0000-2DEB-000000000000","ELEMENT":"4A010000-0000-0000-2DEB-000000000000"}
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m<-- POST /session/03bc6f38-92e7-4466-911d-8006f771689c/element [39m[32m200[39m [90m35 ms - 137[39m [90m[39m
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m-->[39m [37mGET[39m [37m/session/03bc6f38-92e7-4466-911d-8006f771689c/element/4A010000-0000-0000-2DEB-000000000000/displayed[39m [90m[39m
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Executing command 'proxyReqRes'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Matched '/session/03bc6f38-92e7-4466-911d-8006f771689c/element/4A010000-0000-0000-2DEB-000000000000/displayed' to command name 'elementDisplayed'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Proxying [GET /session/03bc6f38-92e7-4466-911d-8006f771689c/element/4A010000-0000-0000-2DEB-000000000000/displayed] to [GET http://127.0.0.1:8100/session/D5C7A883-E9B1-4974-BC0C-6738DD073349/element/4A010000-0000-0000-2DEB-000000000000/displayed] with no body
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Got response with status 200: {"value":true,"sessionId":"D5C7A883-E9B1-4974-BC0C-6738DD073349"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Replacing sessionId D5C7A883-E9B1-4974-BC0C-6738DD073349 with 03bc6f38-92e7-4466-911d-8006f771689c
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m<-- GET /session/03bc6f38-92e7-4466-911d-8006f771689c/element/4A010000-0000-0000-2DEB-000000000000/displayed [39m[32m200[39m [90m19 ms - 14[39m [90m[39m
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/03bc6f38-92e7-4466-911d-8006f771689c/element[39m [90m{"using":"accessibility id","value":"usernameInput"}[39m
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Calling AppiumDriver.findElement() with args: ["accessibility id","usernameInput","03bc6f38-92e7-4466-911d-8006f771689c"]
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Executing command 'findElement'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Valid locator strategies for this request: xpath, id, name, class name, -ios predicate string, -ios class chain, accessibility id, css selector
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Waiting up to 0 ms for condition
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Matched '/element' to command name 'findElement'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Proxying [POST /element] to [POST http://127.0.0.1:8100/session/D5C7A883-E9B1-4974-BC0C-6738DD073349/element] with body: {"using":"accessibility id","value":"usernameInput"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Got response with status 200: {"value":{"ELEMENT":"4A010000-0000-0000-2DEB-000000000000","element-6066-11e4-a52e-4f735466cecf":"4A010000-0000-0000-2DEB-000000000000"},"sessionId":"D5C7A883-E9B1-4974-BC0C-6738DD073349"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Responding to client with driver.findElement() result: {"element-6066-11e4-a52e-4f735466cecf":"4A010000-0000-0000-2DEB-000000000000","ELEMENT":"4A010000-0000-0000-2DEB-000000000000"}
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m<-- POST /session/03bc6f38-92e7-4466-911d-8006f771689c/element [39m[32m200[39m [90m30 ms - 137[39m [90m[39m
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m-->[39m [37mGET[39m [37m/session/03bc6f38-92e7-4466-911d-8006f771689c/element/4A010000-0000-0000-2DEB-000000000000/displayed[39m [90m[39m
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Executing command 'proxyReqRes'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Matched '/session/03bc6f38-92e7-4466-911d-8006f771689c/element/4A010000-0000-0000-2DEB-000000000000/displayed' to command name 'elementDisplayed'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Proxying [GET /session/03bc6f38-92e7-4466-911d-8006f771689c/element/4A010000-0000-0000-2DEB-000000000000/displayed] to [GET http://127.0.0.1:8100/session/D5C7A883-E9B1-4974-BC0C-6738DD073349/element/4A010000-0000-0000-2DEB-000000000000/displayed] with no body
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Got response with status 200: {"value":true,"sessionId":"D5C7A883-E9B1-4974-BC0C-6738DD073349"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Replacing sessionId D5C7A883-E9B1-4974-BC0C-6738DD073349 with 03bc6f38-92e7-4466-911d-8006f771689c
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m<-- GET /session/03bc6f38-92e7-4466-911d-8006f771689c/element/4A010000-0000-0000-2DEB-000000000000/displayed [39m[32m200[39m [90m17 ms - 14[39m [90m[39m
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/03bc6f38-92e7-4466-911d-8006f771689c/element/4A010000-0000-0000-2DEB-000000000000/clear[39m [90m{}[39m
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Calling AppiumDriver.clear() with args: ["4A010000-0000-0000-2DEB-000000000000","03bc6f38-92e7-4466-911d-8006f771689c"]
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Executing command 'clear'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Matched '/element/4A010000-0000-0000-2DEB-000000000000/clear' to command name 'clear'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Proxying [POST /element/4A010000-0000-0000-2DEB-000000000000/clear] to [POST http://127.0.0.1:8100/session/D5C7A883-E9B1-4974-BC0C-6738DD073349/element/4A010000-0000-0000-2DEB-000000000000/clear] with no body
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Got response with status 200: {"value":null,"sessionId":"D5C7A883-E9B1-4974-BC0C-6738DD073349"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Responding to client with driver.clear() result: null
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m<-- POST /session/03bc6f38-92e7-4466-911d-8006f771689c/element/4A010000-0000-0000-2DEB-000000000000/clear [39m[32m200[39m [90m16 ms - 14[39m [90m[39m
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/03bc6f38-92e7-4466-911d-8006f771689c/element/4A010000-0000-0000-2DEB-000000000000/clear[39m [90m{}[39m
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Calling AppiumDriver.clear() with args: ["4A010000-0000-0000-2DEB-000000000000","03bc6f38-92e7-4466-911d-8006f771689c"]
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Executing command 'clear'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Matched '/element/4A010000-0000-0000-2DEB-000000000000/clear' to command name 'clear'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Proxying [POST /element/4A010000-0000-0000-2DEB-000000000000/clear] to [POST http://127.0.0.1:8100/session/D5C7A883-E9B1-4974-BC0C-6738DD073349/element/4A010000-0000-0000-2DEB-000000000000/clear] with no body
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Got response with status 200: {"value":null,"sessionId":"D5C7A883-E9B1-4974-BC0C-6738DD073349"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Responding to client with driver.clear() result: null
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m<-- POST /session/03bc6f38-92e7-4466-911d-8006f771689c/element/4A010000-0000-0000-2DEB-000000000000/clear [39m[32m200[39m [90m14 ms - 14[39m [90m[39m
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/03bc6f38-92e7-4466-911d-8006f771689c/element/4A010000-0000-0000-2DEB-000000000000/value[39m [90m{"text":"test1757049439278@example.com"}[39m
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Calling AppiumDriver.setValue() with args: ["test1757049439278@example.com","4A010000-0000-0000-2DEB-000000000000","03bc6f38-92e7-4466-911d-8006f771689c"]
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Executing command 'setValue'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Matched '/element/4A010000-0000-0000-2DEB-000000000000/value' to command name 'setValue'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Added 'text' property to 'setValue' request body
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Proxying [POST /element/4A010000-0000-0000-2DEB-000000000000/value] to [POST http://127.0.0.1:8100/session/D5C7A883-E9B1-4974-BC0C-6738DD073349/element/4A010000-0000-0000-2DEB-000000000000/value] with body: {"value":["t","e","s","t","1","7","5","7","0","4","9","4","3","9","2","7","8","@","e","x","a","m","p","l","e",".","c","o","m"],"text":"test1757049439278@example.com"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Got response with status 200: {"value":null,"sessionId":"D5C7A883-E9B1-4974-BC0C-6738DD073349"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Responding to client with driver.setValue() result: null
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m<-- POST /session/03bc6f38-92e7-4466-911d-8006f771689c/element/4A010000-0000-0000-2DEB-000000000000/value [39m[32m200[39m [90m1493 ms - 14[39m [90m[39m
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/03bc6f38-92e7-4466-911d-8006f771689c/element[39m [90m{"using":"-ios class chain","value":"**/XCUIElementTypeKeyboard"}[39m
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Calling AppiumDriver.findElement() with args: ["-ios class chain","**/XCUIElementTypeKeyboard","03bc6f38-92e7-4466-911d-8006f771689c"]
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Executing command 'findElement'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Valid locator strategies for this request: xpath, id, name, class name, -ios predicate string, -ios class chain, accessibility id, css selector
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Waiting up to 0 ms for condition
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Matched '/element' to command name 'findElement'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Proxying [POST /element] to [POST http://127.0.0.1:8100/session/D5C7A883-E9B1-4974-BC0C-6738DD073349/element] with body: {"using":"class chain","value":"**/XCUIElementTypeKeyboard"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Got response with status 200: {"value":{"ELEMENT":"3B000000-0000-0000-2DEB-000000000000","element-6066-11e4-a52e-4f735466cecf":"3B000000-0000-0000-2DEB-000000000000"},"sessionId":"D5C7A883-E9B1-4974-BC0C-6738DD073349"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Responding to client with driver.findElement() result: {"element-6066-11e4-a52e-4f735466cecf":"3B000000-0000-0000-2DEB-000000000000","ELEMENT":"3B000000-0000-0000-2DEB-000000000000"}
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m<-- POST /session/03bc6f38-92e7-4466-911d-8006f771689c/element [39m[32m200[39m [90m59 ms - 137[39m [90m[39m
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m-->[39m [37mGET[39m [37m/session/03bc6f38-92e7-4466-911d-8006f771689c/element/3B000000-0000-0000-2DEB-000000000000/displayed[39m [90m[39m
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Executing command 'proxyReqRes'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Matched '/session/03bc6f38-92e7-4466-911d-8006f771689c/element/3B000000-0000-0000-2DEB-000000000000/displayed' to command name 'elementDisplayed'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Proxying [GET /session/03bc6f38-92e7-4466-911d-8006f771689c/element/3B000000-0000-0000-2DEB-000000000000/displayed] to [GET http://127.0.0.1:8100/session/D5C7A883-E9B1-4974-BC0C-6738DD073349/element/3B000000-0000-0000-2DEB-000000000000/displayed] with no body
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Got response with status 200: {"value":true,"sessionId":"D5C7A883-E9B1-4974-BC0C-6738DD073349"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Replacing sessionId D5C7A883-E9B1-4974-BC0C-6738DD073349 with 03bc6f38-92e7-4466-911d-8006f771689c
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m<-- GET /session/03bc6f38-92e7-4466-911d-8006f771689c/element/3B000000-0000-0000-2DEB-000000000000/displayed [39m[32m200[39m [90m29 ms - 14[39m [90m[39m
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/03bc6f38-92e7-4466-911d-8006f771689c/element[39m [90m{"using":"-ios predicate string","value":"type == \"XCUIElementTypeButton\" AND (name == \"Return\" OR label == \"Return\")"}[39m
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Calling AppiumDriver.findElement() with args: ["-ios predicate string","type == \"XCUIElementTypeButton\" AND (name == \"Return\" OR label == \"Return\")","03bc6f38-92e7-4466-911d-8006f771689c"]
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Executing command 'findElement'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Valid locator strategies for this request: xpath, id, name, class name, -ios predicate string, -ios class chain, accessibility id, css selector
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Waiting up to 0 ms for condition
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Matched '/element' to command name 'findElement'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Proxying [POST /element] to [POST http://127.0.0.1:8100/session/D5C7A883-E9B1-4974-BC0C-6738DD073349/element] with body: {"using":"predicate string","value":"type == \"XCUIElementTypeButton\" AND (name == \"Return\" OR label == \"Return\")"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Got response with status 200: {"value":{"ELEMENT":"7F010000-0000-0000-2DEB-000000000000","element-6066-11e4-a52e-4f735466cecf":"7F010000-0000-0000-2DEB-000000000000"},"sessionId":"D5C7A883-E9B1-4974-BC0C-6738DD073349"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Responding to client with driver.findElement() result: {"element-6066-11e4-a52e-4f735466cecf":"7F010000-0000-0000-2DEB-000000000000","ELEMENT":"7F010000-0000-0000-2DEB-000000000000"}
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m<-- POST /session/03bc6f38-92e7-4466-911d-8006f771689c/element [39m[32m200[39m [90m57 ms - 137[39m [90m[39m
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/03bc6f38-92e7-4466-911d-8006f771689c/elements[39m [90m{"using":"-ios predicate string","value":"type == \"XCUIElementTypeButton\" AND (name == \"Return\" OR label == \"Return\")"}[39m
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Calling AppiumDriver.findElements() with args: ["-ios predicate string","type == \"XCUIElementTypeButton\" AND (name == \"Return\" OR label == \"Return\")","03bc6f38-92e7-4466-911d-8006f771689c"]
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Executing command 'findElements'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Valid locator strategies for this request: xpath, id, name, class name, -ios predicate string, -ios class chain, accessibility id, css selector
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Waiting up to 0 ms for condition
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Matched '/elements' to command name 'findElements'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Proxying [POST /elements] to [POST http://127.0.0.1:8100/session/D5C7A883-E9B1-4974-BC0C-6738DD073349/elements] with body: {"using":"predicate string","value":"type == \"XCUIElementTypeButton\" AND (name == \"Return\" OR label == \"Return\")"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Got response with status 200: {"value":[{"ELEMENT":"7F010000-0000-0000-2DEB-000000000000","element-6066-11e4-a52e-4f735466cecf":"7F010000-0000-0000-2DEB-000000000000"}],"sessionId":"D5C7A883-E9B1-4974-BC0C-6738DD073349"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Responding to client with driver.findElements() result: [{"element-6066-11e4-a52e-4f735466cecf":"7F010000-0000-0000-2DEB-000000000000","ELEMENT":"7F010000-0000-0000-2DEB-000000000000"}]
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m<-- POST /session/03bc6f38-92e7-4466-911d-8006f771689c/elements [39m[32m200[39m [90m58 ms - 139[39m [90m[39m
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/03bc6f38-92e7-4466-911d-8006f771689c/element/7F010000-0000-0000-2DEB-000000000000/click[39m [90m{}[39m
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Executing command 'proxyReqRes'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Matched '/session/03bc6f38-92e7-4466-911d-8006f771689c/element/7F010000-0000-0000-2DEB-000000000000/click' to command name 'click'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Proxying [POST /session/03bc6f38-92e7-4466-911d-8006f771689c/element/7F010000-0000-0000-2DEB-000000000000/click] to [POST http://127.0.0.1:8100/session/D5C7A883-E9B1-4974-BC0C-6738DD073349/element/7F010000-0000-0000-2DEB-000000000000/click] with body: {}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Got response with status 200: {"value":null,"sessionId":"D5C7A883-E9B1-4974-BC0C-6738DD073349"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Replacing sessionId D5C7A883-E9B1-4974-BC0C-6738DD073349 with 03bc6f38-92e7-4466-911d-8006f771689c
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m<-- POST /session/03bc6f38-92e7-4466-911d-8006f771689c/element/7F010000-0000-0000-2DEB-000000000000/click [39m[32m200[39m [90m688 ms - 14[39m [90m[39m
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/03bc6f38-92e7-4466-911d-8006f771689c/element[39m [90m{"using":"accessibility id","value":"loginPasswordInput"}[39m
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Calling AppiumDriver.findElement() with args: ["accessibility id","loginPasswordInput","03bc6f38-92e7-4466-911d-8006f771689c"]
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Executing command 'findElement'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Valid locator strategies for this request: xpath, id, name, class name, -ios predicate string, -ios class chain, accessibility id, css selector
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Waiting up to 0 ms for condition
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Matched '/element' to command name 'findElement'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Proxying [POST /element] to [POST http://127.0.0.1:8100/session/D5C7A883-E9B1-4974-BC0C-6738DD073349/element] with body: {"using":"accessibility id","value":"loginPasswordInput"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Got response with status 200: {"value":{"ELEMENT":"4C010000-0000-0000-2DEB-000000000000","element-6066-11e4-a52e-4f735466cecf":"4C010000-0000-0000-2DEB-000000000000"},"sessionId":"D5C7A883-E9B1-4974-BC0C-6738DD073349"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Responding to client with driver.findElement() result: {"element-6066-11e4-a52e-4f735466cecf":"4C010000-0000-0000-2DEB-000000000000","ELEMENT":"4C010000-0000-0000-2DEB-000000000000"}
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m<-- POST /session/03bc6f38-92e7-4466-911d-8006f771689c/element [39m[32m200[39m [90m34 ms - 137[39m [90m[39m
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/03bc6f38-92e7-4466-911d-8006f771689c/elements[39m [90m{"using":"accessibility id","value":"loginPasswordInput"}[39m
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Calling AppiumDriver.findElements() with args: ["accessibility id","loginPasswordInput","03bc6f38-92e7-4466-911d-8006f771689c"]
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Executing command 'findElements'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Valid locator strategies for this request: xpath, id, name, class name, -ios predicate string, -ios class chain, accessibility id, css selector
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Waiting up to 0 ms for condition
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Matched '/elements' to command name 'findElements'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Proxying [POST /elements] to [POST http://127.0.0.1:8100/session/D5C7A883-E9B1-4974-BC0C-6738DD073349/elements] with body: {"using":"accessibility id","value":"loginPasswordInput"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Got response with status 200: {"value":[{"ELEMENT":"4C010000-0000-0000-2DEB-000000000000","element-6066-11e4-a52e-4f735466cecf":"4C010000-0000-0000-2DEB-000000000000"},{"ELEMENT":"4E010000-0000-0000-2DEB-000000000000","element-6066-11e4-a52e-4f735466cecf":"4E010000-0000-0000-2DEB-000000000000"}],"sessionId":"D5C7A883-E9B1-4974-BC0C-6738DD073349"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Responding to client with driver.findElements() result: [{"element-6066-11e4-a52e-4f735466cecf":"4C010000-0000-0000-2DEB-000000000000","ELEMENT":"4C010000-0000-0000-2DEB-000000000000"},{"element-6066-11e4-a52e-4f735466cecf":"4E010000-0000-0000-2DEB-000000000000","ELEMENT":"4E010000-0000-0000-2DEB-000000000000"}]
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m<-- POST /session/03bc6f38-92e7-4466-911d-8006f771689c/elements [39m[32m200[39m [90m44 ms - 267[39m [90m[39m
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m-->[39m [37mGET[39m [37m/session/03bc6f38-92e7-4466-911d-8006f771689c/element/4C010000-0000-0000-2DEB-000000000000/displayed[39m [90m[39m
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Executing command 'proxyReqRes'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Matched '/session/03bc6f38-92e7-4466-911d-8006f771689c/element/4C010000-0000-0000-2DEB-000000000000/displayed' to command name 'elementDisplayed'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Proxying [GET /session/03bc6f38-92e7-4466-911d-8006f771689c/element/4C010000-0000-0000-2DEB-000000000000/displayed] to [GET http://127.0.0.1:8100/session/D5C7A883-E9B1-4974-BC0C-6738DD073349/element/4C010000-0000-0000-2DEB-000000000000/displayed] with no body
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Got response with status 200: {"value":true,"sessionId":"D5C7A883-E9B1-4974-BC0C-6738DD073349"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Replacing sessionId D5C7A883-E9B1-4974-BC0C-6738DD073349 with 03bc6f38-92e7-4466-911d-8006f771689c
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m<-- GET /session/03bc6f38-92e7-4466-911d-8006f771689c/element/4C010000-0000-0000-2DEB-000000000000/displayed [39m[32m200[39m [90m17 ms - 14[39m [90m[39m
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/03bc6f38-92e7-4466-911d-8006f771689c/element/4C010000-0000-0000-2DEB-000000000000/clear[39m [90m{}[39m
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Calling AppiumDriver.clear() with args: ["4C010000-0000-0000-2DEB-000000000000","03bc6f38-92e7-4466-911d-8006f771689c"]
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Executing command 'clear'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Matched '/element/4C010000-0000-0000-2DEB-000000000000/clear' to command name 'clear'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Proxying [POST /element/4C010000-0000-0000-2DEB-000000000000/clear] to [POST http://127.0.0.1:8100/session/D5C7A883-E9B1-4974-BC0C-6738DD073349/element/4C010000-0000-0000-2DEB-000000000000/clear] with no body
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Got response with status 200: {"value":null,"sessionId":"D5C7A883-E9B1-4974-BC0C-6738DD073349"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Responding to client with driver.clear() result: null
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m<-- POST /session/03bc6f38-92e7-4466-911d-8006f771689c/element/4C010000-0000-0000-2DEB-000000000000/clear [39m[32m200[39m [90m15 ms - 14[39m [90m[39m
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/03bc6f38-92e7-4466-911d-8006f771689c/element/4C010000-0000-0000-2DEB-000000000000/clear[39m [90m{}[39m
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Calling AppiumDriver.clear() with args: ["4C010000-0000-0000-2DEB-000000000000","03bc6f38-92e7-4466-911d-8006f771689c"]
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Executing command 'clear'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Matched '/element/4C010000-0000-0000-2DEB-000000000000/clear' to command name 'clear'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Proxying [POST /element/4C010000-0000-0000-2DEB-000000000000/clear] to [POST http://127.0.0.1:8100/session/D5C7A883-E9B1-4974-BC0C-6738DD073349/element/4C010000-0000-0000-2DEB-000000000000/clear] with no body
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Got response with status 200: {"value":null,"sessionId":"D5C7A883-E9B1-4974-BC0C-6738DD073349"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Responding to client with driver.clear() result: null
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m<-- POST /session/03bc6f38-92e7-4466-911d-8006f771689c/element/4C010000-0000-0000-2DEB-000000000000/clear [39m[32m200[39m [90m15 ms - 14[39m [90m[39m
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/03bc6f38-92e7-4466-911d-8006f771689c/element/4C010000-0000-0000-2DEB-000000000000/value[39m [90m{"text":"Pass1757049439278"}[39m
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Calling AppiumDriver.setValue() with args: ["Pass1757049439278","4C010000-0000-0000-2DEB-000000000000","03bc6f38-92e7-4466-911d-8006f771689c"]
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Executing command 'setValue'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Matched '/element/4C010000-0000-0000-2DEB-000000000000/value' to command name 'setValue'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Added 'text' property to 'setValue' request body
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Proxying [POST /element/4C010000-0000-0000-2DEB-000000000000/value] to [POST http://127.0.0.1:8100/session/D5C7A883-E9B1-4974-BC0C-6738DD073349/element/4C010000-0000-0000-2DEB-000000000000/value] with body: {"value":["P","a","s","s","1","7","5","7","0","4","9","4","3","9","2","7","8"],"text":"Pass1757049439278"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Got response with status 200: {"value":null,"sessionId":"D5C7A883-E9B1-4974-BC0C-6738DD073349"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Responding to client with driver.setValue() result: null
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m<-- POST /session/03bc6f38-92e7-4466-911d-8006f771689c/element/4C010000-0000-0000-2DEB-000000000000/value [39m[32m200[39m [90m1251 ms - 14[39m [90m[39m
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/03bc6f38-92e7-4466-911d-8006f771689c/element[39m [90m{"using":"-ios class chain","value":"**/XCUIElementTypeKeyboard"}[39m
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Calling AppiumDriver.findElement() with args: ["-ios class chain","**/XCUIElementTypeKeyboard","03bc6f38-92e7-4466-911d-8006f771689c"]
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Executing command 'findElement'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Valid locator strategies for this request: xpath, id, name, class name, -ios predicate string, -ios class chain, accessibility id, css selector
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Waiting up to 0 ms for condition
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Matched '/element' to command name 'findElement'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Proxying [POST /element] to [POST http://127.0.0.1:8100/session/D5C7A883-E9B1-4974-BC0C-6738DD073349/element] with body: {"using":"class chain","value":"**/XCUIElementTypeKeyboard"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Got response with status 200: {"value":{"ELEMENT":"3B000000-0000-0000-2DEB-000000000000","element-6066-11e4-a52e-4f735466cecf":"3B000000-0000-0000-2DEB-000000000000"},"sessionId":"D5C7A883-E9B1-4974-BC0C-6738DD073349"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Responding to client with driver.findElement() result: {"element-6066-11e4-a52e-4f735466cecf":"3B000000-0000-0000-2DEB-000000000000","ELEMENT":"3B000000-0000-0000-2DEB-000000000000"}
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m<-- POST /session/03bc6f38-92e7-4466-911d-8006f771689c/element [39m[32m200[39m [90m56 ms - 137[39m [90m[39m
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m-->[39m [37mGET[39m [37m/session/03bc6f38-92e7-4466-911d-8006f771689c/element/3B000000-0000-0000-2DEB-000000000000/displayed[39m [90m[39m
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Executing command 'proxyReqRes'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Matched '/session/03bc6f38-92e7-4466-911d-8006f771689c/element/3B000000-0000-0000-2DEB-000000000000/displayed' to command name 'elementDisplayed'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Proxying [GET /session/03bc6f38-92e7-4466-911d-8006f771689c/element/3B000000-0000-0000-2DEB-000000000000/displayed] to [GET http://127.0.0.1:8100/session/D5C7A883-E9B1-4974-BC0C-6738DD073349/element/3B000000-0000-0000-2DEB-000000000000/displayed] with no body
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Got response with status 200: {"value":true,"sessionId":"D5C7A883-E9B1-4974-BC0C-6738DD073349"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Replacing sessionId D5C7A883-E9B1-4974-BC0C-6738DD073349 with 03bc6f38-92e7-4466-911d-8006f771689c
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m<-- GET /session/03bc6f38-92e7-4466-911d-8006f771689c/element/3B000000-0000-0000-2DEB-000000000000/displayed [39m[32m200[39m [90m28 ms - 14[39m [90m[39m
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/03bc6f38-92e7-4466-911d-8006f771689c/element[39m [90m{"using":"-ios predicate string","value":"type == \"XCUIElementTypeButton\" AND (name == \"Return\" OR label == \"Return\")"}[39m
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Calling AppiumDriver.findElement() with args: ["-ios predicate string","type == \"XCUIElementTypeButton\" AND (name == \"Return\" OR label == \"Return\")","03bc6f38-92e7-4466-911d-8006f771689c"]
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Executing command 'findElement'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Valid locator strategies for this request: xpath, id, name, class name, -ios predicate string, -ios class chain, accessibility id, css selector
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Waiting up to 0 ms for condition
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Matched '/element' to command name 'findElement'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Proxying [POST /element] to [POST http://127.0.0.1:8100/session/D5C7A883-E9B1-4974-BC0C-6738DD073349/element] with body: {"using":"predicate string","value":"type == \"XCUIElementTypeButton\" AND (name == \"Return\" OR label == \"Return\")"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Got response with status 200: {"value":{"ELEMENT":"AF010000-0000-0000-2DEB-000000000000","element-6066-11e4-a52e-4f735466cecf":"AF010000-0000-0000-2DEB-000000000000"},"sessionId":"D5C7A883-E9B1-4974-BC0C-6738DD073349"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Responding to client with driver.findElement() result: {"element-6066-11e4-a52e-4f735466cecf":"AF010000-0000-0000-2DEB-000000000000","ELEMENT":"AF010000-0000-0000-2DEB-000000000000"}
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m<-- POST /session/03bc6f38-92e7-4466-911d-8006f771689c/element [39m[32m200[39m [90m54 ms - 137[39m [90m[39m
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/03bc6f38-92e7-4466-911d-8006f771689c/elements[39m [90m{"using":"-ios predicate string","value":"type == \"XCUIElementTypeButton\" AND (name == \"Return\" OR label == \"Return\")"}[39m
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Calling AppiumDriver.findElements() with args: ["-ios predicate string","type == \"XCUIElementTypeButton\" AND (name == \"Return\" OR label == \"Return\")","03bc6f38-92e7-4466-911d-8006f771689c"]
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Executing command 'findElements'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Valid locator strategies for this request: xpath, id, name, class name, -ios predicate string, -ios class chain, accessibility id, css selector
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Waiting up to 0 ms for condition
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Matched '/elements' to command name 'findElements'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Proxying [POST /elements] to [POST http://127.0.0.1:8100/session/D5C7A883-E9B1-4974-BC0C-6738DD073349/elements] with body: {"using":"predicate string","value":"type == \"XCUIElementTypeButton\" AND (name == \"Return\" OR label == \"Return\")"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Got response with status 200: {"value":[{"ELEMENT":"AF010000-0000-0000-2DEB-000000000000","element-6066-11e4-a52e-4f735466cecf":"AF010000-0000-0000-2DEB-000000000000"}],"sessionId":"D5C7A883-E9B1-4974-BC0C-6738DD073349"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Responding to client with driver.findElements() result: [{"element-6066-11e4-a52e-4f735466cecf":"AF010000-0000-0000-2DEB-000000000000","ELEMENT":"AF010000-0000-0000-2DEB-000000000000"}]
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m<-- POST /session/03bc6f38-92e7-4466-911d-8006f771689c/elements [39m[32m200[39m [90m54 ms - 139[39m [90m[39m
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/03bc6f38-92e7-4466-911d-8006f771689c/element/AF010000-0000-0000-2DEB-000000000000/click[39m [90m{}[39m
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Executing command 'proxyReqRes'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Matched '/session/03bc6f38-92e7-4466-911d-8006f771689c/element/AF010000-0000-0000-2DEB-000000000000/click' to command name 'click'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Proxying [POST /session/03bc6f38-92e7-4466-911d-8006f771689c/element/AF010000-0000-0000-2DEB-000000000000/click] to [POST http://127.0.0.1:8100/session/D5C7A883-E9B1-4974-BC0C-6738DD073349/element/AF010000-0000-0000-2DEB-000000000000/click] with body: {}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Got response with status 200: {"value":null,"sessionId":"D5C7A883-E9B1-4974-BC0C-6738DD073349"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Replacing sessionId D5C7A883-E9B1-4974-BC0C-6738DD073349 with 03bc6f38-92e7-4466-911d-8006f771689c
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m<-- POST /session/03bc6f38-92e7-4466-911d-8006f771689c/element/AF010000-0000-0000-2DEB-000000000000/click [39m[32m200[39m [90m685 ms - 14[39m [90m[39m
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/03bc6f38-92e7-4466-911d-8006f771689c/element[39m [90m{"using":"accessibility id","value":"loginButton"}[39m
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Calling AppiumDriver.findElement() with args: ["accessibility id","loginButton","03bc6f38-92e7-4466-911d-8006f771689c"]
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Executing command 'findElement'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Valid locator strategies for this request: xpath, id, name, class name, -ios predicate string, -ios class chain, accessibility id, css selector
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Waiting up to 0 ms for condition
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Matched '/element' to command name 'findElement'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Proxying [POST /element] to [POST http://127.0.0.1:8100/session/D5C7A883-E9B1-4974-BC0C-6738DD073349/element] with body: {"using":"accessibility id","value":"loginButton"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Got response with status 200: {"value":{"ELEMENT":"47010000-0000-0000-2DEB-000000000000","element-6066-11e4-a52e-4f735466cecf":"47010000-0000-0000-2DEB-000000000000"},"sessionId":"D5C7A883-E9B1-4974-BC0C-6738DD073349"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Responding to client with driver.findElement() result: {"element-6066-11e4-a52e-4f735466cecf":"47010000-0000-0000-2DEB-000000000000","ELEMENT":"47010000-0000-0000-2DEB-000000000000"}
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m<-- POST /session/03bc6f38-92e7-4466-911d-8006f771689c/element [39m[32m200[39m [90m34 ms - 137[39m [90m[39m
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/03bc6f38-92e7-4466-911d-8006f771689c/element/47010000-0000-0000-2DEB-000000000000/click[39m [90m{}[39m
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Executing command 'proxyReqRes'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Matched '/session/03bc6f38-92e7-4466-911d-8006f771689c/element/47010000-0000-0000-2DEB-000000000000/click' to command name 'click'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Proxying [POST /session/03bc6f38-92e7-4466-911d-8006f771689c/element/47010000-0000-0000-2DEB-000000000000/click] to [POST http://127.0.0.1:8100/session/D5C7A883-E9B1-4974-BC0C-6738DD073349/element/47010000-0000-0000-2DEB-000000000000/click] with body: {}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Got response with status 200: {"value":null,"sessionId":"D5C7A883-E9B1-4974-BC0C-6738DD073349"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Replacing sessionId D5C7A883-E9B1-4974-BC0C-6738DD073349 with 03bc6f38-92e7-4466-911d-8006f771689c
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m<-- POST /session/03bc6f38-92e7-4466-911d-8006f771689c/element/47010000-0000-0000-2DEB-000000000000/click [39m[32m200[39m [90m325 ms - 14[39m [90m[39m
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/03bc6f38-92e7-4466-911d-8006f771689c/element[39m [90m{"using":"accessibility id","value":"welcomeText"}[39m
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Calling AppiumDriver.findElement() with args: ["accessibility id","welcomeText","03bc6f38-92e7-4466-911d-8006f771689c"]
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Executing command 'findElement'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Valid locator strategies for this request: xpath, id, name, class name, -ios predicate string, -ios class chain, accessibility id, css selector
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Waiting up to 0 ms for condition
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Matched '/element' to command name 'findElement'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Proxying [POST /element] to [POST http://127.0.0.1:8100/session/D5C7A883-E9B1-4974-BC0C-6738DD073349/element] with body: {"using":"accessibility id","value":"welcomeText"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Got response with status 404: {"value":{"error":"no such element","message":"unable to find an element using 'accessibility id', value 'welcomeText'","traceback":"(\n\t0   WebDriverAgentLib                   0x000000010924feb4 FBNoSuchElementErrorResponseForRequest + 252\n\t1   WebDriverAgentLib                   0x000000010924fcd8 +[FBFindElementCommands handleFindElement:] + 344\n\t2   WebDriverAgentLib                   0x0000000109211edc -[FBRoute_TargetAction mountRequest:intoResponse:] + 168\n\t3   WebDriverAgentLib                   0x00000001091fae74 __37-[FBWebServer registerRouteHandlers:]_block_invoke + 428\n\t4   WebDriverAgentLib                   0x0000000109234178 -[RoutingHTTPServer handleRoute:withRequest:response:] + 168\n\t5   WebDriverAgentLib                   0x0000000109234c6c __72-[RoutingHTTPServer routeMethod:withPath:parameters:request:connection:]_block_invoke + 64\n\t6   libdispatch.dylib                   0x0000000180197278 _dispatch_client_callout + 12\n\t7   libdispatch.dylib                   0x00000001...
+[38;5;211m[03bc6f38][0m[38;5;123m[W3C][0m Matched W3C error code 'no such element' to NoSuchElementError
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Encountered internal error running command: NoSuchElementError: An element could not be located on the page using the given search parameters.
+    at XCUITestDriver.doNativeFind (/Users/srividyadinesh/AppiumReactNatDemo/node_modules/appium-xcuitest-driver/lib/commands/find.js:143:13)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at XCUITestDriver.findNativeElementOrElements (/Users/srividyadinesh/AppiumReactNatDemo/node_modules/appium-xcuitest-driver/lib/commands/find.js:97:12)
+    at XCUITestDriver.findElOrEls (/Users/srividyadinesh/AppiumReactNatDemo/node_modules/appium-xcuitest-driver/lib/commands/find.js:24:14)
+    at XCUITestDriver.findElOrElsWithProcessing (/Users/srividyadinesh/AppiumReactNatDemo/node_modules/@appium/base-driver/lib/basedriver/commands/find.ts:60:12)
+    at XCUITestDriver.findElement (/Users/srividyadinesh/AppiumReactNatDemo/node_modules/@appium/base-driver/lib/basedriver/commands/find.ts:75:12)
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m<-- POST /session/03bc6f38-92e7-4466-911d-8006f771689c/element [39m[33m404[39m [90m14 ms - 1071[39m [90m[39m
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/03bc6f38-92e7-4466-911d-8006f771689c/elements[39m [90m{"using":"accessibility id","value":"welcomeText"}[39m
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Calling AppiumDriver.findElements() with args: ["accessibility id","welcomeText","03bc6f38-92e7-4466-911d-8006f771689c"]
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Executing command 'findElements'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Valid locator strategies for this request: xpath, id, name, class name, -ios predicate string, -ios class chain, accessibility id, css selector
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Waiting up to 0 ms for condition
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Matched '/elements' to command name 'findElements'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Proxying [POST /elements] to [POST http://127.0.0.1:8100/session/D5C7A883-E9B1-4974-BC0C-6738DD073349/elements] with body: {"using":"accessibility id","value":"welcomeText"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Got response with status 200: {"value":[],"sessionId":"D5C7A883-E9B1-4974-BC0C-6738DD073349"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Responding to client with driver.findElements() result: []
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m<-- POST /session/03bc6f38-92e7-4466-911d-8006f771689c/elements [39m[32m200[39m [90m11 ms - 12[39m [90m[39m
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/03bc6f38-92e7-4466-911d-8006f771689c/element[39m [90m{"using":"-ios predicate string","value":"type == \"XCUIElementTypeStaticText\" AND (name CONTAINS[c] \"Welcome\" OR label CONTAINS[c] \"Welcome\" OR value CONTAINS[c] \"Welcome\")"}[39m
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Calling AppiumDriver.findElement() with args: ["-ios predicate string","type == \"XCUIElementTypeStaticText\" AND (name CONTAINS[c] \"Welcome\" OR label CONTAINS[c] \"Welcome\" OR value CONTAINS[c] \"Welcome\")","03bc6f38-92e7-4466-911d-8006f771689c"]
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Executing command 'findElement'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Valid locator strategies for this request: xpath, id, name, class name, -ios predicate string, -ios class chain, accessibility id, css selector
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Waiting up to 0 ms for condition
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Matched '/element' to command name 'findElement'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Proxying [POST /element] to [POST http://127.0.0.1:8100/session/D5C7A883-E9B1-4974-BC0C-6738DD073349/element] with body: {"using":"predicate string","value":"type == \"XCUIElementTypeStaticText\" AND (name CONTAINS[c] \"Welcome\" OR label CONTAINS[c] \"Welcome\" OR value CONTAINS[c] \"Welcome\")"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Got response with status 200: {"value":{"ELEMENT":"B4010000-0000-0000-2DEB-000000000000","element-6066-11e4-a52e-4f735466cecf":"B4010000-0000-0000-2DEB-000000000000"},"sessionId":"D5C7A883-E9B1-4974-BC0C-6738DD073349"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Responding to client with driver.findElement() result: {"element-6066-11e4-a52e-4f735466cecf":"B4010000-0000-0000-2DEB-000000000000","ELEMENT":"B4010000-0000-0000-2DEB-000000000000"}
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m<-- POST /session/03bc6f38-92e7-4466-911d-8006f771689c/element [39m[32m200[39m [90m23 ms - 137[39m [90m[39m
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m-->[39m [37mGET[39m [37m/session/03bc6f38-92e7-4466-911d-8006f771689c/element/B4010000-0000-0000-2DEB-000000000000/displayed[39m [90m[39m
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Executing command 'proxyReqRes'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Matched '/session/03bc6f38-92e7-4466-911d-8006f771689c/element/B4010000-0000-0000-2DEB-000000000000/displayed' to command name 'elementDisplayed'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Proxying [GET /session/03bc6f38-92e7-4466-911d-8006f771689c/element/B4010000-0000-0000-2DEB-000000000000/displayed] to [GET http://127.0.0.1:8100/session/D5C7A883-E9B1-4974-BC0C-6738DD073349/element/B4010000-0000-0000-2DEB-000000000000/displayed] with no body
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Got response with status 200: {"value":true,"sessionId":"D5C7A883-E9B1-4974-BC0C-6738DD073349"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Replacing sessionId D5C7A883-E9B1-4974-BC0C-6738DD073349 with 03bc6f38-92e7-4466-911d-8006f771689c
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m<-- GET /session/03bc6f38-92e7-4466-911d-8006f771689c/element/B4010000-0000-0000-2DEB-000000000000/displayed [39m[32m200[39m [90m15 ms - 14[39m [90m[39m
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m-->[39m [37mGET[39m [37m/session/03bc6f38-92e7-4466-911d-8006f771689c/element/B4010000-0000-0000-2DEB-000000000000/text[39m [90m[39m
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Executing command 'proxyReqRes'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Matched '/session/03bc6f38-92e7-4466-911d-8006f771689c/element/B4010000-0000-0000-2DEB-000000000000/text' to command name 'getText'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Proxying [GET /session/03bc6f38-92e7-4466-911d-8006f771689c/element/B4010000-0000-0000-2DEB-000000000000/text] to [GET http://127.0.0.1:8100/session/D5C7A883-E9B1-4974-BC0C-6738DD073349/element/B4010000-0000-0000-2DEB-000000000000/text] with no body
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Got response with status 200: {"value":"Welcome, First1757049439278!","sessionId":"D5C7A883-E9B1-4974-BC0C-6738DD073349"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Replacing sessionId D5C7A883-E9B1-4974-BC0C-6738DD073349 with 03bc6f38-92e7-4466-911d-8006f771689c
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m<-- GET /session/03bc6f38-92e7-4466-911d-8006f771689c/element/B4010000-0000-0000-2DEB-000000000000/text [39m[32m200[39m [90m12 ms - 40[39m [90m[39m
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/03bc6f38-92e7-4466-911d-8006f771689c/element[39m [90m{"using":"accessibility id","value":"logoutButton"}[39m
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Calling AppiumDriver.findElement() with args: ["accessibility id","logoutButton","03bc6f38-92e7-4466-911d-8006f771689c"]
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Executing command 'findElement'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Valid locator strategies for this request: xpath, id, name, class name, -ios predicate string, -ios class chain, accessibility id, css selector
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Waiting up to 0 ms for condition
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Matched '/element' to command name 'findElement'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Proxying [POST /element] to [POST http://127.0.0.1:8100/session/D5C7A883-E9B1-4974-BC0C-6738DD073349/element] with body: {"using":"accessibility id","value":"logoutButton"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Got response with status 200: {"value":{"ELEMENT":"B6010000-0000-0000-2DEB-000000000000","element-6066-11e4-a52e-4f735466cecf":"B6010000-0000-0000-2DEB-000000000000"},"sessionId":"D5C7A883-E9B1-4974-BC0C-6738DD073349"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Responding to client with driver.findElement() result: {"element-6066-11e4-a52e-4f735466cecf":"B6010000-0000-0000-2DEB-000000000000","ELEMENT":"B6010000-0000-0000-2DEB-000000000000"}
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m<-- POST /session/03bc6f38-92e7-4466-911d-8006f771689c/element [39m[32m200[39m [90m23 ms - 137[39m [90m[39m
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/03bc6f38-92e7-4466-911d-8006f771689c/elements[39m [90m{"using":"accessibility id","value":"logoutButton"}[39m
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Calling AppiumDriver.findElements() with args: ["accessibility id","logoutButton","03bc6f38-92e7-4466-911d-8006f771689c"]
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Executing command 'findElements'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Valid locator strategies for this request: xpath, id, name, class name, -ios predicate string, -ios class chain, accessibility id, css selector
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Waiting up to 0 ms for condition
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Matched '/elements' to command name 'findElements'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Proxying [POST /elements] to [POST http://127.0.0.1:8100/session/D5C7A883-E9B1-4974-BC0C-6738DD073349/elements] with body: {"using":"accessibility id","value":"logoutButton"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Got response with status 200: {"value":[{"ELEMENT":"B6010000-0000-0000-2DEB-000000000000","element-6066-11e4-a52e-4f735466cecf":"B6010000-0000-0000-2DEB-000000000000"}],"sessionId":"D5C7A883-E9B1-4974-BC0C-6738DD073349"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Responding to client with driver.findElements() result: [{"element-6066-11e4-a52e-4f735466cecf":"B6010000-0000-0000-2DEB-000000000000","ELEMENT":"B6010000-0000-0000-2DEB-000000000000"}]
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m<-- POST /session/03bc6f38-92e7-4466-911d-8006f771689c/elements [39m[32m200[39m [90m23 ms - 139[39m [90m[39m
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/03bc6f38-92e7-4466-911d-8006f771689c/element/B6010000-0000-0000-2DEB-000000000000/click[39m [90m{}[39m
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Executing command 'proxyReqRes'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Matched '/session/03bc6f38-92e7-4466-911d-8006f771689c/element/B6010000-0000-0000-2DEB-000000000000/click' to command name 'click'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Proxying [POST /session/03bc6f38-92e7-4466-911d-8006f771689c/element/B6010000-0000-0000-2DEB-000000000000/click] to [POST http://127.0.0.1:8100/session/D5C7A883-E9B1-4974-BC0C-6738DD073349/element/B6010000-0000-0000-2DEB-000000000000/click] with body: {}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Got response with status 200: {"value":null,"sessionId":"D5C7A883-E9B1-4974-BC0C-6738DD073349"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Replacing sessionId D5C7A883-E9B1-4974-BC0C-6738DD073349 with 03bc6f38-92e7-4466-911d-8006f771689c
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m<-- POST /session/03bc6f38-92e7-4466-911d-8006f771689c/element/B6010000-0000-0000-2DEB-000000000000/click [39m[32m200[39m [90m433 ms - 14[39m [90m[39m
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/03bc6f38-92e7-4466-911d-8006f771689c/element[39m [90m{"using":"accessibility id","value":"usernameInput"}[39m
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Calling AppiumDriver.findElement() with args: ["accessibility id","usernameInput","03bc6f38-92e7-4466-911d-8006f771689c"]
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Executing command 'findElement'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Valid locator strategies for this request: xpath, id, name, class name, -ios predicate string, -ios class chain, accessibility id, css selector
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Waiting up to 0 ms for condition
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Matched '/element' to command name 'findElement'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Proxying [POST /element] to [POST http://127.0.0.1:8100/session/D5C7A883-E9B1-4974-BC0C-6738DD073349/element] with body: {"using":"accessibility id","value":"usernameInput"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Got response with status 200: {"value":{"ELEMENT":"BF010000-0000-0000-2DEB-000000000000","element-6066-11e4-a52e-4f735466cecf":"BF010000-0000-0000-2DEB-000000000000"},"sessionId":"D5C7A883-E9B1-4974-BC0C-6738DD073349"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Responding to client with driver.findElement() result: {"element-6066-11e4-a52e-4f735466cecf":"BF010000-0000-0000-2DEB-000000000000","ELEMENT":"BF010000-0000-0000-2DEB-000000000000"}
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m<-- POST /session/03bc6f38-92e7-4466-911d-8006f771689c/element [39m[32m200[39m [90m39 ms - 137[39m [90m[39m
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m-->[39m [37mGET[39m [37m/session/03bc6f38-92e7-4466-911d-8006f771689c/element/BF010000-0000-0000-2DEB-000000000000/displayed[39m [90m[39m
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Executing command 'proxyReqRes'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Matched '/session/03bc6f38-92e7-4466-911d-8006f771689c/element/BF010000-0000-0000-2DEB-000000000000/displayed' to command name 'elementDisplayed'
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Proxying [GET /session/03bc6f38-92e7-4466-911d-8006f771689c/element/BF010000-0000-0000-2DEB-000000000000/displayed] to [GET http://127.0.0.1:8100/session/D5C7A883-E9B1-4974-BC0C-6738DD073349/element/BF010000-0000-0000-2DEB-000000000000/displayed] with no body
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Got response with status 200: {"value":true,"sessionId":"D5C7A883-E9B1-4974-BC0C-6738DD073349"}
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Replacing sessionId D5C7A883-E9B1-4974-BC0C-6738DD073349 with 03bc6f38-92e7-4466-911d-8006f771689c
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m<-- GET /session/03bc6f38-92e7-4466-911d-8006f771689c/element/BF010000-0000-0000-2DEB-000000000000/displayed [39m[32m200[39m [90m21 ms - 14[39m [90m[39m
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m-->[39m [37mDELETE[39m [37m/session/03bc6f38-92e7-4466-911d-8006f771689c[39m [90m[39m
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Calling AppiumDriver.deleteSession() with args: ["03bc6f38-92e7-4466-911d-8006f771689c"]
+[38;5;211m[03bc6f38][0m[38;5;169m[AppiumDriver@e40f][0m Event 'quitSessionRequested' logged at 1757049456618 (15:17:36 GMT+1000 (Australian Eastern Standard Time))
+[38;5;211m[03bc6f38][0m[38;5;169m[AppiumDriver@e40f][0m Removing session 03bc6f38-92e7-4466-911d-8006f771689c from our master session list
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Proxying [DELETE /session/03bc6f38-92e7-4466-911d-8006f771689c] to [DELETE http://127.0.0.1:8100/session/D5C7A883-E9B1-4974-BC0C-6738DD073349] with no body
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Got response with status 200: {"value":null,"sessionId":null}
+[38;5;211m[03bc6f38][0m[38;5;23m[DevCon Factory][0m Releasing connections for 0C47DFCD-C130-4894-8918-B5C8F6D6FDB0 device on any port number
+[38;5;211m[03bc6f38][0m[38;5;23m[DevCon Factory][0m Found cached connections to release: ["0C47DFCD-C130-4894-8918-B5C8F6D6FDB0:8100","0C47DFCD-C130-4894-8918-B5C8F6D6FDB0:9100"]
+[38;5;211m[03bc6f38][0m[38;5;23m[DevCon Factory][0m Cached connections count: 0
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Not clearing log files. Use `clearSystemFiles` capability to turn on.
+[38;5;211m[03bc6f38][0m[38;5;145m[XCUITestDriver@d91b][0m Stopping iOS log capture
+[38;5;211m[03bc6f38][0m[38;5;169m[AppiumDriver@e40f][0m Event 'quitSessionFinished' logged at 1757049457696 (15:17:37 GMT+1000 (Australian Eastern Standard Time))
+[38;5;211m[03bc6f38][0m[38;5;169m[AppiumDriver@e40f][0m Received response: null
+[38;5;211m[03bc6f38][0m[38;5;169m[AppiumDriver@e40f][0m But deleting session, so not returning
+[38;5;211m[03bc6f38][0m[38;5;169m[AppiumDriver@e40f][0m Responding to client with driver.deleteSession() result: null
+[38;5;211m[03bc6f38][0m[38;5;86m[HTTP][0m [37m<-- DELETE /session/03bc6f38-92e7-4466-911d-8006f771689c [39m[32m200[39m [90m1079 ms - 14[39m [90m[39m

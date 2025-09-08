@@ -1,3 +1,11 @@
 {
-  "extends": "@react-native/typescript-config/tsconfig.json"
+  "compilerOptions": {
+    "target": "es2020",
+    "module": "commonjs",
+    "lib": ["ES2021", "DOM"],
+    "types": ["node", "@wdio/globals/types", "mocha", "chai"],
+    "skipLibCheck": true,
+    "moduleResolution": "node"
+  },
+  "include": ["wdio.conf.js", "test/**/*.ts", "backend/**/*.ts", "backend/**/*.js"]
 }
