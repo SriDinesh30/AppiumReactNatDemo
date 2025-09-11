@@ -37,9 +37,9 @@ Optional BrowserStack runs (Android, with Local enabled)
 │  │  └─ Welcome.screen.ts
 │  └─ specs/
 │     ├─ e2e.registration.test.ts        # Classic (no AI)
-│     ├─ e2e.registration.ai.test.ts     # AI-assisted (moderate)
-│     ├─ e2e.registration.ollama.test.ts # AI-heavy (Ollama)
-│     └─ e2e.registration.llm.test.ts    # Light AI
+│     ├─ e2e.registration.ai.test.ts     # AI-light
+│     ├─ e2e.registration.ollama.test.ts # AI-heavy
+│     └─ e2e.registration.llm.test.ts    # AI-Moderate
 ├─ scripts/
 │  └─ bs-upload-and-set.mjs   # Upload APK to BrowserStack & cache app ID
 ├─ wdio.conf.js               # Android local config
@@ -56,6 +56,7 @@ Xcode (for iOS simulator builds)
 Appium 3 (via devDependencies)
 Allure CLI (npm i -g allure-commandline or npx allure)
 BrowserStack account for Android tests
+MySql db root user credentials
 
 Optional:
 Ollama (AI-heavy tests) → ollama.com
@@ -94,6 +95,15 @@ Output: ios/build/Build/Products/Debug-iphonesimulator/AppiumReactNatDemo.app
 ⚠️ BrowserStack does not accept .app or .zip simulators. Needs signed IPA.
 
 ▶️ Run Tests Locally
+
+Pre-requisites:
+Ensure to start the below in difefrent terminal consoles before tests are run:
+- start Appium Server : npx appium
+- start backend server : cd backend && node server.js
+- start metro app by clearing cache : npx react-native start --reset-cache
+- (optional) start browser stack in local (invokes browser stac web page ato key in the Access Key) : export BS_LOCAL_ID=RNBS_1
+  ./BrowserStackLocal --key "$BROWSERSTACK_ACCESS_KEY" --local-identifier "$BS_LOCAL_ID"
+- (optional) login to mysql db: mysql -u root -p
 
 Android (Emulator)
 npm run android:test       # Classic (no AI)
